@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#070d24">
+<title>支持与帮助 / Support | pay4sleep</title>
+<meta name="description" content="pay4sleep 支持页面（中英双语）：取消订阅、恢复购买、申请退款、删除账号并清除本机数据、紧急解锁和屏幕使用时间权限。">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiMwYjEzMzAiLz48cGF0aCBkPSJNNDQgNDUuNUExOCAxOCAwIDAgMSAyMiAyMi41IDE5IDE5IDAgMSAwIDQ0IDQ1LjVaIiBmaWxsPSIjZjFjZDcyIi8+PC9zdmc+">
+<style>
+/* pay4sleep legal site — shared styles, fully self-contained */
+:root {
+  --bg: #f5f7fc;
+  --surface: #ffffff;
+  --ink: #111b35;
+  --body: #35415c;
+  --muted: #68738e;
+  --line: #e3e8f2;
+  --line-soft: #edf1f8;
+  --accent: #3355e6;
+  --accent-ink: #2641be;
+  --accent-soft: #eef2ff;
+  --gold: #f1cd72;
+  --navy: #070d24;
+  --navy-2: #101d4a;
+  --shadow: 0 24px 64px rgba(13, 29, 68, 0.09);
+  --max: 1080px;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  color: var(--body);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.78;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.doc-page { background: linear-gradient(180deg, #f7f9fe 0%, #f3f6fc 60%, #f5f7fc 100%); }
+body.landing { background: #f5f7fc; }
+::selection { background: #dfe6ff; color: #12214f; }
+img, svg { display: block; max-width: 100%; }
+a { color: var(--accent-ink); text-decoration-thickness: 0.08em; text-underline-offset: 0.18em; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 3px solid rgba(51, 85, 230, 0.45); outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+.skip-link {
+  position: absolute; left: -9999px; top: 0; z-index: 100;
+  background: #fff; color: var(--ink); padding: 10px 16px; border-radius: 0 0 12px 0;
+  text-decoration: none; font-weight: 700;
+}
+.skip-link:focus { left: 0; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom: 1px solid rgba(216, 223, 238, 0.8);
+  -webkit-backdrop-filter: saturate(160%) blur(16px);
+  backdrop-filter: saturate(160%) blur(16px);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 68px;
+}
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; flex: 0 0 auto; }
+.brand:hover { color: var(--ink); }
+.brand-mark { width: 36px; height: 36px; border-radius: 11px; box-shadow: 0 5px 14px rgba(15, 32, 82, 0.18); flex: 0 0 auto; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+.brand-text strong { font-size: 18px; letter-spacing: -0.025em; font-weight: 800; }
+.brand-text small { font-size: 9.5px; color: var(--muted); letter-spacing: 0.15em; text-transform: uppercase; margin-top: 4px; font-weight: 700; }
+.site-nav { display: flex; align-items: center; gap: 2px; min-width: 0; }
+.site-nav a {
+  display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap;
+  color: var(--body); font-size: 14px; font-weight: 650; text-decoration: none;
+  padding: 8px 12px; border-radius: 999px; transition: background 0.18s ease, color 0.18s ease;
+}
+.site-nav a small { font-size: 10px; color: var(--muted); font-weight: 600; letter-spacing: 0.02em; }
+.site-nav a:hover { background: #ecf0fb; color: var(--ink); }
+.site-nav a:hover small { color: var(--muted); }
+.site-nav a[aria-current="page"] { background: var(--ink); color: #fff; }
+.site-nav a[aria-current="page"] small { color: rgba(255, 255, 255, 0.66); }
+
+/* Shared page hero */
+.page-hero {
+  position: relative; overflow: hidden; color: #fff;
+  padding: 64px 0 100px;
+  background:
+    radial-gradient(760px 420px at 88% -14%, rgba(246, 205, 110, 0.25), transparent 64%),
+    radial-gradient(680px 500px at 6% 110%, rgba(74, 105, 255, 0.34), transparent 64%),
+    linear-gradient(135deg, #070d23 0%, #0b173c 56%, #14235a 100%);
+}
+.page-hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.62;
+  background-image:
+    radial-gradient(1.3px 1.3px at 18% 24%, rgba(255, 255, 255, 0.7) 50%, transparent 52%),
+    radial-gradient(1px 1px at 72% 18%, rgba(255, 255, 255, 0.55) 50%, transparent 52%),
+    radial-gradient(1.6px 1.6px at 44% 72%, rgba(255, 255, 255, 0.45) 50%, transparent 52%),
+    radial-gradient(1px 1px at 88% 60%, rgba(255, 255, 255, 0.55) 50%, transparent 52%);
+  background-size: 260px 230px, 320px 270px, 380px 330px, 290px 300px;
+}
+.page-hero::after {
+  content: ""; position: absolute; right: -160px; top: -210px; width: 560px; height: 560px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(246, 205, 110, 0.22) 0%, rgba(246, 205, 110, 0.07) 38%, transparent 68%);
+  pointer-events: none;
+}
+.page-hero .wrap { position: relative; z-index: 1; }
+.eyebrow {
+  margin: 0 0 16px; color: #aebcf0; font-size: 11.5px; font-weight: 750;
+  letter-spacing: 0.17em; text-transform: uppercase;
+}
+.page-hero h1 {
+  margin: 0; max-width: 860px; color: #fff;
+  font-size: clamp(2.15rem, 4.8vw, 3.5rem); line-height: 1.13; letter-spacing: -0.038em; font-weight: 800;
+}
+.page-hero h1 .en {
+  display: block; margin-top: 11px; color: #b9c5ec; font-size: 0.49em; line-height: 1.25;
+  font-weight: 600; letter-spacing: -0.015em;
+}
+.hero-meta { margin: 20px 0 0; color: #aab6db; font-size: 13.5px; line-height: 1.65; }
+.lang-switch {
+  display: inline-flex; align-items: center; gap: 2px; margin-top: 20px; padding: 4px;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.lang-switch a {
+  display: inline-block; padding: 7px 16px; border-radius: 999px; color: #e8edff; font-size: 13px;
+  line-height: 1.2; font-weight: 700; text-decoration: none; transition: background 0.18s ease;
+}
+.lang-switch a:hover { background: rgba(255, 255, 255, 0.13); color: #fff; }
+
+/* Document body */
+.doc-card {
+  position: relative; margin-top: -62px; padding: clamp(22px, 4vw, 46px) clamp(20px, 4.4vw, 52px) 48px;
+  background: var(--surface); border: 1px solid rgba(224, 230, 242, 0.9); border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+.doc-body { color: var(--body); }
+.lang-section { scroll-margin-top: 92px; }
+.lang-section + .lang-section { margin-top: 54px; padding-top: 46px; border-top: 1px solid var(--line); }
+.doc-body .lang-section > h2 {
+  display: flex; align-items: center; gap: 14px; margin: 4px 0 22px;
+  color: var(--accent-ink); font-size: 12px; line-height: 1.4; font-weight: 800;
+  letter-spacing: 0.16em; text-transform: uppercase;
+}
+.doc-body .lang-section > h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.doc-body h2, .doc-body h3, .doc-body h4 { color: var(--ink); scroll-margin-top: 88px; }
+.doc-body h3 {
+  margin: 2.35rem 0 0.8rem; font-size: clamp(1.14rem, 1.8vw, 1.33rem); line-height: 1.4;
+  letter-spacing: -0.017em; font-weight: 750;
+}
+.doc-body .lang-section > h2 + h3 { margin-top: 1.45rem; }
+.doc-body h4 { margin: 1.7rem 0 0.55rem; font-size: 1.02rem; line-height: 1.5; font-weight: 700; }
+.doc-body p { margin: 0.78rem 0; }
+.doc-body p:first-child { margin-top: 0; }
+.doc-body strong { color: var(--ink); font-weight: 700; }
+.doc-body ul, .doc-body ol { margin: 0.75rem 0 1.15rem; padding-left: 1.35rem; }
+.doc-body li { margin: 0.5rem 0; padding-left: 0.18rem; }
+.doc-body li::marker { color: var(--accent); font-weight: 700; }
+.doc-body li > ul, .doc-body li > ol { margin-top: 0.35rem; margin-bottom: 0.35rem; }
+.doc-body a { color: var(--accent-ink); font-weight: 550; overflow-wrap: anywhere; }
+.doc-body a:hover { color: var(--accent); }
+.doc-body blockquote {
+  margin: 0 0 1.8rem; padding: 18px 20px; color: #2a3658; font-size: 15px; line-height: 1.75;
+  background: linear-gradient(135deg, #eef3ff, #f8faff); border: 1px solid #dfe7ff; border-left: 4px solid var(--accent);
+  border-radius: 14px;
+}
+.doc-body blockquote p { margin: 0; }
+.doc-body blockquote strong { color: var(--ink); }
+.doc-body hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+.doc-body .note { color: var(--muted); font-size: 14px; }
+.doc-body code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+
+/* Footer */
+.site-footer { margin-top: 76px; padding: 44px 0 30px; color: #aeb9d9; background: #070d24; }
+.footer-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 26px; flex-wrap: wrap; }
+.footer-brand { color: #fff; text-decoration: none; }
+.footer-brand:hover { color: #fff; }
+.footer-brand strong { color: #fff; }
+.footer-brand small { color: #8190b5; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; padding-top: 6px; }
+.footer-nav a { color: #d7def5; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.footer-nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
+.footer-note {
+  margin: 24px 0 0; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #8794b8; font-size: 12.5px; line-height: 1.75;
+}
+.footer-note + .footer-note { margin-top: 8px; padding-top: 0; border-top: 0; }
+.site-footer a { color: #d9e1f9; }
+.site-footer a:hover { color: #fff; }
+
+/* Landing: hero */
+.hero {
+  position: relative; overflow: hidden; color: #fff; padding: 82px 0 94px;
+  background:
+    radial-gradient(840px 500px at 78% 8%, rgba(247, 206, 111, 0.18), transparent 62%),
+    radial-gradient(720px 560px at -4% 106%, rgba(77, 107, 255, 0.36), transparent 64%),
+    linear-gradient(135deg, #060c21 0%, #0a163a 56%, #17275f 100%);
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.68;
+  background-image:
+    radial-gradient(1.4px 1.4px at 16% 26%, rgba(255, 255, 255, 0.75) 50%, transparent 52%),
+    radial-gradient(1px 1px at 66% 14%, rgba(255, 255, 255, 0.6) 50%, transparent 52%),
+    radial-gradient(1.6px 1.6px at 38% 78%, rgba(255, 255, 255, 0.5) 50%, transparent 52%),
+    radial-gradient(1px 1px at 92% 48%, rgba(255, 255, 255, 0.55) 50%, transparent 52%);
+  background-size: 290px 250px, 340px 290px, 420px 370px, 320px 310px;
+}
+.hero .wrap { position: relative; z-index: 1; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(300px, 0.88fr); align-items: center; gap: 50px; }
+.eyebrow.gold { color: #f4d78e; }
+.hero h1 {
+  margin: 0 0 22px; color: #fff; font-size: clamp(2.4rem, 5.6vw, 4.5rem); line-height: 1.08;
+  letter-spacing: -0.045em; font-weight: 820;
+}
+.hero h1 .en {
+  display: block; margin-top: 14px; color: #b9c5ec; font-size: 0.43em; line-height: 1.25;
+  font-weight: 600; letter-spacing: -0.015em;
+}
+.hero-sub { max-width: 58ch; margin: 0; color: #b9c5e8; font-size: clamp(15px, 1.5vw, 17px); line-height: 1.85; }
+.hero-sub + .hero-sub { margin-top: 6px; color: #94a3cc; font-size: 14px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 21px;
+  border: 1px solid transparent; border-radius: 999px; font-size: 14px; font-weight: 750; line-height: 1;
+  text-decoration: none; transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { color: #18203d; background: #f2d07f; box-shadow: 0 12px 32px rgba(242, 208, 127, 0.22); }
+.btn-primary:hover { color: #18203d; background: #ffe19d; }
+.btn-ghost { color: #edf1ff; background: rgba(255, 255, 255, 0.045); border-color: rgba(255, 255, 255, 0.22); }
+.btn-ghost:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
+.hero-art { min-width: 0; }
+.hero-moon { width: 100%; max-width: 470px; height: auto; margin-left: auto; filter: drop-shadow(0 28px 46px rgba(0, 0, 0, 0.28)); animation: moon-drift 9s ease-in-out infinite alternate; }
+@keyframes moon-drift { from { transform: translateY(0); } to { transform: translateY(-7px); } }
+
+/* Landing: sections and cards */
+.section { padding-top: 64px; }
+.section-head { max-width: 700px; margin-bottom: 28px; }
+.section-kicker { margin: 0 0 10px; color: var(--accent-ink); font-size: 11.5px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; }
+.section-head h2 { margin: 0 0 10px; color: var(--ink); font-size: clamp(1.75rem, 3.2vw, 2.45rem); line-height: 1.2; letter-spacing: -0.035em; font-weight: 800; }
+.section-head h2 .en { display: block; margin-top: 6px; color: var(--muted); font-size: 0.55em; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
+.section-head p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.8; }
+.link-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.link-card {
+  display: flex; flex-direction: column; min-height: 100%; padding: 26px;
+  color: var(--body); text-decoration: none; background: #fff; border: 1px solid var(--line); border-radius: 22px;
+  box-shadow: 0 8px 28px rgba(17, 30, 72, 0.045);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.link-card:hover { color: var(--body); border-color: #cfd9f3; box-shadow: 0 18px 42px rgba(17, 30, 72, 0.1); transform: translateY(-3px); }
+.card-icon { display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 18px; color: var(--accent); background: var(--accent-soft); border-radius: 14px; }
+.card-icon svg { width: 23px; height: 23px; }
+.link-card h3 { margin: 0; color: var(--ink); font-size: 1.24rem; line-height: 1.3; letter-spacing: -0.02em; font-weight: 800; }
+.link-card h3 .card-en { display: block; margin-top: 4px; color: var(--muted); font-size: 0.6em; font-weight: 600; letter-spacing: 0; }
+.link-card p { margin: 12px 0 20px; color: var(--muted); font-size: 14.5px; line-height: 1.75; }
+.card-cta { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; color: var(--accent-ink); font-size: 13.5px; font-weight: 750; }
+.card-cta span { transition: transform 0.18s ease; }
+.link-card:hover .card-cta span { transform: translateX(3px); }
+.fact-band {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0;
+  margin-top: 10px; padding: 8px 30px; color: #cfd8f3; border-radius: 26px;
+  background:
+    radial-gradient(520px 260px at 100% 0%, rgba(241, 205, 114, 0.12), transparent 70%),
+    linear-gradient(135deg, #080e25, #111e4a);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+.fact { padding: 26px 0; }
+.fact + .fact { padding-left: 26px; border-left: 1px solid rgba(255, 255, 255, 0.12); }
+.fact-kicker { margin: 0 0 7px; color: var(--gold); font-size: 10.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
+.fact h3 { margin: 0 0 4px; color: #fff; font-size: 1.06rem; line-height: 1.4; font-weight: 750; }
+.fact h3 .en { display: block; color: #90a0c8; font-size: 0.6em; font-weight: 600; letter-spacing: 0.01em; }
+.fact p { margin: 10px 0 0; color: #aebae0; font-size: 13.5px; line-height: 1.75; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-art { display: none; }
+  .hero { padding: 64px 0 76px; }
+  .link-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fact-band { grid-template-columns: 1fr; padding: 8px 26px; }
+  .fact + .fact { padding-left: 0; border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+}
+@media (max-width: 760px) {
+  .site-header .wrap { flex-wrap: nowrap; gap: 8px; min-height: 62px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 33px; height: 33px; border-radius: 10px; }
+  .brand-text small { display: none; }
+  .brand-text strong { font-size: 17px; }
+  .site-nav { flex: 1; justify-content: flex-end; overflow-x: auto; scrollbar-width: none; }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { padding: 7px 10px; font-size: 13px; }
+  .site-nav a small { display: none; }
+  .wrap { width: min(var(--max), calc(100% - 32px)); }
+  .page-hero { padding: 46px 0 86px; }
+  .page-hero h1 { font-size: clamp(2rem, 10vw, 2.9rem); }
+  .hero { padding: 52px 0 64px; }
+  .hero h1 { font-size: clamp(2.25rem, 11.5vw, 3.4rem); }
+  .hero-sub { font-size: 15px; }
+  .section { padding-top: 48px; }
+  .link-grid { grid-template-columns: 1fr; }
+  .link-card { padding: 22px; }
+  .doc-card { margin-top: -56px; border-radius: 22px; padding-top: 28px; }
+  .lang-section + .lang-section { margin-top: 42px; padding-top: 36px; }
+  .doc-body h3 { margin-top: 1.9rem; }
+  .footer-top { flex-direction: column; gap: 18px; }
+  .site-footer { margin-top: 56px; padding-top: 36px; }
+}
+@media (max-width: 380px) {
+  .site-nav a { padding-left: 8px; padding-right: 8px; }
+  .brand-text strong { font-size: 16px; }
+  .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+@media print {
+  body, body.doc-page, body.landing { background: #fff !important; color: #111; }
+  .site-header, .site-footer, .lang-switch, .skip-link, .hero-art { display: none !important; }
+  .page-hero, .hero { padding: 18px 0 24px !important; color: #111 !important; background: #fff !important; }
+  .page-hero::before, .page-hero::after, .hero::before { display: none !important; }
+  .page-hero h1, .page-hero h1 .en, .hero h1, .hero h1 .en, .hero-meta, .eyebrow { color: #111 !important; }
+  .doc-card { margin-top: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+  .doc-body a { color: #111; }
+  .lang-section + .lang-section { page-break-before: always; }
+}
+
+/* Contextual English lines inside bilingual cards and notes */
+.bi-en { display: block; margin-top: 4px; color: inherit; opacity: 0.82; }
+.section-head .bi-en { margin-top: 5px; }
+.link-card .bi-en { margin-top: 4px; }
+.fact .bi-en { margin-top: 3px; color: #91a0c8; opacity: 1; }
+
+</style>
+</head>
+<body class="doc-page">
+<a class="skip-link" href="#main">跳到主要内容 / Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="pay4sleep — 首页 / Home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0b1330"/><path d="M27.5 28.4A10.8 10.8 0 0 1 14 14.1a11.7 11.7 0 1 0 13.5 14.3Z" fill="#f1cd72"/></svg>
+      <span class="brand-text"><strong>pay4sleep</strong><small>Legal Center</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航 / Primary navigation">
+      <a href="index.html">首页<small>Home</small></a><a href="privacy.html">隐私<small>Privacy</small></a><a href="terms.html">条款<small>Terms</small></a><a href="support.html" aria-current="page">支持<small>Support</small></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">pay4sleep · Legal Center</p>
+      <h1>支持与帮助<span class="en" lang="en">Support</span></h1>
+      <p class="hero-meta">取消订阅 · 恢复购买 · 删除账号 · 紧急解锁<br>Subscriptions, purchases, deletion and emergency access</p>
+      <nav class="lang-switch" aria-label="页面语言 / Page language">
+        <a href="#zh" lang="zh-CN">中文</a>
+        <a href="#en" lang="en">English</a>
+      </nav>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <article class="doc-card doc-body">
+      <div class="lang-section" id="zh" lang="zh-CN">
+        <h2>中文</h2>
+
+        <blockquote><strong>登录是可选的。</strong> 您可以选择 Sign in with Apple，也可以选择“先不登录，用本机账号继续”。登录不是使用 App 的前提，App 不要求必须有账号才能使用。</blockquote>
+
+        <h3>1. 联系我们</h3>
+        <p>我们通过 GitHub Issues 提供支持：<a href="https://github.com/Alert-Wang/pay4sleep-legal/issues">github.com/Alert-Wang/pay4sleep-legal/issues</a>。你可以在那里报告问题、询问使用方式，或提出隐私和条款相关的问题。</p>
+        <p>GitHub Issues 是公开渠道，请不要发布 Apple ID、订单号、收据、设备序列号、付款详情、验证码等敏感信息。账单、取消订阅和退款由 Apple 处理，请直接联系 Apple（见下文）。我们会尽力在合理时间内回复；支持语言为中文和英文。</p>
+
+        <h3>2. 取消或管理订阅</h3>
+        <p>订阅由 Apple App Store 管理。pay4sleep 无法直接替你取消 Apple 订阅；删除 App、退出登录或删除账号都不会自动取消订阅。</p>
+        <ol>
+          <li>在 iPhone 上打开“设置”，点你的姓名（Apple 账户），进入“订阅”；也可以打开 App Store，进入账户页面后选择“订阅”。</li>
+          <li>选择 <strong>pay4sleep Monthly</strong>（pay4sleep 月度计划）。</li>
+          <li>点“取消订阅”（或关闭自动续订），并按系统提示确认。</li>
+          <li>取消后，通常仍可使用至当前付费期结束。为避免下一期被扣费，请至少在当前订阅期结束前 24 小时取消，具体以 Apple 的规则和页面提示为准。</li>
+        </ol>
+        <p>如果看不到订阅，请确认正在使用购买时的同一个 Apple 账户，并在 App 内尝试“恢复购买”；如仍有问题，请联系 <a href="https://apps.apple.com/account/subscriptions">Apple 的订阅管理页面</a>或 Apple 支持。取消订阅本身不会自动退款；退款见第 4 节。</p>
+
+        <h3>3. 恢复购买</h3>
+        <ol>
+          <li>确认 iPhone 已登录购买时使用的 Apple 账户，并且网络可用。</li>
+          <li>打开 pay4sleep，在“设置”或订阅页面点“恢复购买”，等待 App Store 返回结果。</li>
+          <li>如果订阅仍有效，App 会重新同步订阅状态；如果订阅已过期或被取消，恢复购买不会重新开通订阅。</li>
+        </ol>
+        <p>“恢复购买”用于恢复你的 Apple 订阅。消耗型充值的到账以 StoreKit 的交易确认为准；如果已经付款但 credit 未显示，请先重新打开 App、检查网络，再联系我们。</p>
+
+        <h3>4. 申请退款</h3>
+        <p>所有退款请求都由 Apple 处理和决定，我们无法直接批准、拒绝或加速退款。请通过 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 或 Apple 支持提交请求。</p>
+        <p>如果 Apple 批准订阅退款并完成退款，App 会按规则扣回该期已发放的 30 credit，并冻结相关计划。具体以 App 内记录为准，详见<a href="terms.html">使用条款</a>第 9 条。</p>
+
+        <h3>5. 删除账号并清除本机数据</h3>
+        <p>你可以在 App 的“设置”中使用“删除账号并清除本机数据”。确认后，App 会删除：</p>
+        <ul>
+          <li>本机 Application Support 中的账号存档，包括计划与设置、credit 余额与流水、每晚记录、昵称、Sign in with Apple 用户标识（如有）以及本机保存的交易/订阅状态；</li>
+          <li>App Group 中与锁机有关的共享数据、本机事件/诊断日志，以及待处理的本地提醒；</li>
+          <li>App 写入本机钥匙串的账号备份；</li>
+          <li>该账号备份在 iCloud 钥匙串中的副本。</li>
+        </ul>
+        <p><strong>删除后，上述数据无法恢复，我们也没有服务器副本可以找回；未使用的 credit 会一并失效，不能提现、转让或恢复。</strong> 如要继续使用，需要重新设置计划。仅卸载 App 可能不会清除钥匙串备份。</p>
+        <p>锁机期间不能删除账号，请先解锁后再操作。</p>
+        <blockquote><strong>删除账号不会取消订阅。</strong> 该操作不会取消你的 Apple App Store 订阅，也不能自动取消；订阅仍会按 Apple 的规则续费，直至你在 App Store 的订阅管理中单独取消。Apple 保存的购买、账单和退款记录也不会因此删除。</blockquote>
+
+        <h3>6. 紧急解锁</h3>
+        <p>锁机期间确实需要使用手机时，在屏蔽页点“紧急解锁”，按提示打开通知或 App，查看后果和扣减金额，再进行最后确认。确认后，当晚立即按未达标处理并按适用金额扣减 credit（至少 15 credit），连续记录清零，且不能撤回。请慎重确认。</p>
+        <p>如暂时不需要解锁，可使用“我再坚持一下”返回。紧急情况下请优先使用 iPhone 系统自带的电话或紧急呼叫，不要依赖 pay4sleep。</p>
+
+        <h3>7. 关闭或重新授权屏幕使用时间</h3>
+        <p><strong>重新授权：</strong>打开 pay4sleep，按页面提示授权“屏幕使用时间 / Family Controls”，并通过系统 App 选择器设置白名单。如果 App 没有弹出授权提示，请检查系统设置中的屏幕使用时间权限。</p>
+        <p><strong>关闭权限：</strong>打开 iPhone“设置” &gt; “屏幕使用时间” &gt; “有权访问的 App”（不同 iOS 版本可能显示为 Apps with Access to Screen Time 等类似名称），找到 pay4sleep 并关闭或移除访问权限。你随时可以这样做，这是系统提供的最终解除方式。</p>
+        <p>撤销屏幕使用时间权限会使锁机失效，并可能按 App 规则被记为未达标、产生扣减；这不是避免扣减的方法。重新授权后，旧的本机计划与记录仍以 App 内显示为准。</p>
+
+        <h3>8. 到点后仍被锁</h3>
+        <p>打开 pay4sleep，在“设置”中进入“到点没解锁？”，按页面提示执行修复以清除残留限制。如果仍无法解除，可以重启设备，或按第 7 节撤销屏幕使用时间权限作为最后手段；同时请通过 GitHub Issues 反馈，并附上 iOS 版本、机型和发生时间。</p>
+
+        <h3>9. 登录、数据与隐私</h3>
+        <p>使用 App 不要求必须登录。如果你使用 Sign in with Apple，App 只在本机保存 Apple 返回的用户标识，不请求姓名和邮箱。如果选择本机账号，App 不保存 Apple 用户标识。</p>
+        <p>计划、余额、记录和设置保存在本机，并备份到本机钥匙串；开启 iCloud 钥匙串时，Apple 会同步一份给 iCloud 钥匙串，开发者无法读取。我们没有开发者服务器，不接入分析、广告或第三方 SDK。详情请阅读<a href="privacy.html">隐私政策</a>。</p>
+
+        <h3>10. 联系时请提供什么</h3>
+        <ul>
+          <li>App 版本、iOS 版本和 iPhone 机型；</li>
+          <li>问题发生的时间和操作步骤，以及你预期与实际看到的结果；</li>
+          <li>如有错误提示，请提供提示内容或截图；</li>
+          <li>截图请先遮挡 Apple ID、订单号、收据、设备序列号等敏感信息。</li>
+        </ul>
+        <p>请不要在公开 Issue 中发布 Apple ID、密码、付款卡信息、验证码、完整订单号或收据。付款、取消订阅和退款请交给 Apple 处理。</p>
+      </div>
+
+      <div class="lang-section" id="en" lang="en">
+        <h2>English</h2>
+
+        <blockquote><strong>Signing in is optional.</strong> You can use Sign in with Apple or choose "Continue without signing in" to use a local account. You do not need an account to use the App.</blockquote>
+
+        <h3>1. Contact support</h3>
+        <p>We provide support through GitHub Issues: <a href="https://github.com/Alert-Wang/pay4sleep-legal/issues">github.com/Alert-Wang/pay4sleep-legal/issues</a>. You can report a problem, ask how to use the App, or raise a privacy or terms question there.</p>
+        <p>GitHub Issues is public. Please do not post your Apple ID, order number, receipt, device serial number, payment details, verification codes or other sensitive information. Billing, cancellations and refunds are handled by Apple; contact Apple directly (see below). We try to respond within a reasonable time. We support both Chinese and English.</p>
+
+        <h3>2. Cancel or manage your subscription</h3>
+        <p>Subscriptions are managed by Apple's App Store. pay4sleep cannot cancel your Apple subscription for you, and deleting the App, signing out or deleting your account does not cancel the subscription.</p>
+        <ol>
+          <li>On iPhone, open Settings, tap your name (Apple Account) and go to Subscriptions. Alternatively, open the App Store, open your account page and select Subscriptions.</li>
+          <li>Select <strong>pay4sleep Monthly</strong>.</li>
+          <li>Tap Cancel Subscription (or turn off auto-renew) and confirm as prompted.</li>
+          <li>After cancellation, you can usually keep using the subscription until the end of the current paid period. To avoid being charged for the next period, cancel at least 24 hours before the current period ends, subject to Apple's rules and the on-screen instructions.</li>
+        </ol>
+        <p>If you do not see the subscription, make sure you are signed in to the same Apple Account used for the purchase and try Restore Purchases in the App. If the issue persists, use <a href="https://apps.apple.com/account/subscriptions">Apple's subscription management page</a> or contact Apple Support. Cancellation alone does not automatically produce a refund; see Section 4 for refunds.</p>
+
+        <h3>3. Restore purchases</h3>
+        <ol>
+          <li>Make sure iPhone is signed in to the Apple Account used for the purchase and has a network connection.</li>
+          <li>Open pay4sleep and tap Restore Purchases in Settings or on the subscription page, then wait for the App Store result.</li>
+          <li>If the subscription is still active, the App will resynchronize its status. If the subscription has expired or been cancelled, Restore Purchases will not start a new subscription.</li>
+        </ol>
+        <p>Restore Purchases is for restoring your Apple subscription. Consumable top-ups are credited based on StoreKit's transaction confirmation. If you were charged but credit has not appeared, reopen the App and check your connection, then contact us.</p>
+
+        <h3>4. Request a refund</h3>
+        <p>All refund requests are handled and decided by Apple; we cannot directly approve, reject or expedite a refund. Submit a request through <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> or Apple Support.</p>
+        <p>If Apple approves and completes a subscription refund, the App will, under its rules, take back the 30 credit issued for that period and freeze the relevant plan. The App's records control. See Section 9 of the <a href="terms.html">Terms of Use</a>.</p>
+
+        <h3>5. Delete your account and local data</h3>
+        <p>You can use "Delete account and local data" in the App's Settings. Once confirmed, the App deletes:</p>
+        <ul>
+          <li>the account archive in local Application Support, including the plan and settings, credit balance and ledger, night records, nickname, Sign in with Apple user identifier (if any), and locally stored transaction/subscription status;</li>
+          <li>shared App Group data used for locking, local event/diagnostic logs, and pending local reminders;</li>
+          <li>the account backup written to the local keychain; and</li>
+          <li>the copy of that account backup in iCloud Keychain.</li>
+        </ul>
+        <p><strong>After deletion, this data cannot be recovered, and we have no server copy from which to restore it; unused credit is lost and cannot be withdrawn, transferred or restored.</strong> To use the App again, you will need to set up a plan again. Uninstalling only the App may not clear keychain backups.</p>
+        <p>You cannot delete your account while locked; unlock first and try again.</p>
+        <blockquote><strong>Deleting your account does not cancel your subscription.</strong> The action does not cancel your Apple App Store subscription and cannot cancel it automatically. The subscription will continue to renew under Apple's rules until you cancel it separately in your App Store subscription settings. Purchase, billing and refund records held by Apple are not deleted by this action.</blockquote>
+
+        <h3>6. Emergency unlock</h3>
+        <p>If you truly need to use your phone during lock hours, tap "Emergency unlock" on the shield screen, follow the notification or open the App, review the consequences and amount, then confirm. Once confirmed, that night is immediately treated as missed, credit is deducted at the applicable amount (at least 15 credit), your streak resets, and the action cannot be undone. Confirm carefully.</p>
+        <p>If you do not need to unlock, choose "I'll keep going" to go back. In an emergency, use iPhone's built-in phone or emergency call functions rather than relying on pay4sleep.</p>
+
+        <h3>7. Turn Screen Time access off or back on</h3>
+        <p><strong>Grant access again:</strong> open pay4sleep and follow the prompt to allow Screen Time/Family Controls, then choose your allowed apps in the system app picker. If the App does not show an authorization prompt, check your Screen Time permissions in Settings.</p>
+        <p><strong>Turn access off:</strong> open iPhone Settings &gt; Screen Time &gt; Apps with Access to Screen Time (the name may vary by iOS version), find pay4sleep and turn off or remove access. You can do this at any time; it is the system-provided way to remove the restriction.</p>
+        <p>Revoking Screen Time access disables locking and may, under the App's rules, be treated as a missed night and lead to deductions; it is not a way to avoid deductions. After you grant access again, existing local plans and records are as shown in the App.</p>
+
+        <h3>8. Still locked after wake-up</h3>
+        <p>Open pay4sleep, go to Settings and open "Still locked after wake-up?". Follow the prompt to run Fix and clear any remaining restriction. If that does not work, restart the device or, as a last resort, revoke Screen Time access under Section 7. Please also report it through GitHub Issues with your iOS version, iPhone model and the time it happened.</p>
+
+        <h3>9. Sign-in, data and privacy</h3>
+        <p>You do not need to sign in to use the App. If you use Sign in with Apple, the App stores only the user identifier returned by Apple on your device and does not request your name or email. If you choose a local account, the App does not store an Apple user identifier.</p>
+        <p>Plans, balances, records and settings are stored locally and backed up in the local keychain; when iCloud Keychain is enabled, Apple syncs a copy to iCloud Keychain, which the developer cannot read. We have no developer server and integrate no analytics, advertising or third-party SDKs. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+        <h3>10. What to include when you contact us</h3>
+        <ul>
+          <li>App version, iOS version and iPhone model;</li>
+          <li>When the issue happened, the steps you took, and what you expected versus what you saw;</li>
+          <li>Any error message or screenshot;</li>
+          <li>Before sharing a screenshot, mask your Apple ID, order number, receipt, device serial number and similar sensitive information.</li>
+        </ul>
+        <p>Please do not post your Apple ID, passwords, payment card details, verification codes, full order numbers or receipts in a public issue. For payments, cancellations and refunds, please contact Apple.</p>
+      </div>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="index.html" aria-label="pay4sleep — 首页 / Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0b1330"/><path d="M27.5 28.4A10.8 10.8 0 0 1 14 14.1a11.7 11.7 0 1 0 13.5 14.3Z" fill="#f1cd72"/></svg>
+        <span class="brand-text"><strong>pay4sleep</strong><small>Legal Center</small></span>
+      </a>
+      <nav class="footer-nav" aria-label="页脚导航 / Footer navigation">
+        <a href="index.html">首页 / Home</a><a href="privacy.html">隐私 / Privacy</a><a href="terms.html">条款 / Terms</a><a href="support.html">支持 / Support</a>
+      </nav>
+    </div>
+    <p class="footer-note">生效日期 / Effective date: 2026-12-21 · 运营者 / Operator: pay4sleep</p>
+    <p class="footer-note">本网站为 pay4sleep 的法律与隐私信息页面。使用 App 还须遵守 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准 EULA</a>。/ This site provides legal and privacy information for pay4sleep. Use of the App is also subject to <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard EULA</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

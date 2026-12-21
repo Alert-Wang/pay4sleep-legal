@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#070d24">
+<title>隐私政策 / Privacy Policy | pay4sleep</title>
+<meta name="description" content="pay4sleep 隐私政策（中英双语）：数据保存在本机，备份到钥匙串；可选的 Sign in with Apple；不接入分析、广告或第三方 SDK；删除账号并清除本机数据不会取消 App Store 订阅。">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiMwYjEzMzAiLz48cGF0aCBkPSJNNDQgNDUuNUExOCAxOCAwIDAgMSAyMiAyMi41IDE5IDE5IDAgMSAwIDQ0IDQ1LjVaIiBmaWxsPSIjZjFjZDcyIi8+PC9zdmc+">
+<style>
+/* pay4sleep legal site — shared styles, fully self-contained */
+:root {
+  --bg: #f5f7fc;
+  --surface: #ffffff;
+  --ink: #111b35;
+  --body: #35415c;
+  --muted: #68738e;
+  --line: #e3e8f2;
+  --line-soft: #edf1f8;
+  --accent: #3355e6;
+  --accent-ink: #2641be;
+  --accent-soft: #eef2ff;
+  --gold: #f1cd72;
+  --navy: #070d24;
+  --navy-2: #101d4a;
+  --shadow: 0 24px 64px rgba(13, 29, 68, 0.09);
+  --max: 1080px;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  color: var(--body);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.78;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.doc-page { background: linear-gradient(180deg, #f7f9fe 0%, #f3f6fc 60%, #f5f7fc 100%); }
+body.landing { background: #f5f7fc; }
+::selection { background: #dfe6ff; color: #12214f; }
+img, svg { display: block; max-width: 100%; }
+a { color: var(--accent-ink); text-decoration-thickness: 0.08em; text-underline-offset: 0.18em; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 3px solid rgba(51, 85, 230, 0.45); outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+.skip-link {
+  position: absolute; left: -9999px; top: 0; z-index: 100;
+  background: #fff; color: var(--ink); padding: 10px 16px; border-radius: 0 0 12px 0;
+  text-decoration: none; font-weight: 700;
+}
+.skip-link:focus { left: 0; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom: 1px solid rgba(216, 223, 238, 0.8);
+  -webkit-backdrop-filter: saturate(160%) blur(16px);
+  backdrop-filter: saturate(160%) blur(16px);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 68px;
+}
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; flex: 0 0 auto; }
+.brand:hover { color: var(--ink); }
+.brand-mark { width: 36px; height: 36px; border-radius: 11px; box-shadow: 0 5px 14px rgba(15, 32, 82, 0.18); flex: 0 0 auto; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+.brand-text strong { font-size: 18px; letter-spacing: -0.025em; font-weight: 800; }
+.brand-text small { font-size: 9.5px; color: var(--muted); letter-spacing: 0.15em; text-transform: uppercase; margin-top: 4px; font-weight: 700; }
+.site-nav { display: flex; align-items: center; gap: 2px; min-width: 0; }
+.site-nav a {
+  display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap;
+  color: var(--body); font-size: 14px; font-weight: 650; text-decoration: none;
+  padding: 8px 12px; border-radius: 999px; transition: background 0.18s ease, color 0.18s ease;
+}
+.site-nav a small { font-size: 10px; color: var(--muted); font-weight: 600; letter-spacing: 0.02em; }
+.site-nav a:hover { background: #ecf0fb; color: var(--ink); }
+.site-nav a:hover small { color: var(--muted); }
+.site-nav a[aria-current="page"] { background: var(--ink); color: #fff; }
+.site-nav a[aria-current="page"] small { color: rgba(255, 255, 255, 0.66); }
+
+/* Shared page hero */
+.page-hero {
+  position: relative; overflow: hidden; color: #fff;
+  padding: 64px 0 100px;
+  background:
+    radial-gradient(760px 420px at 88% -14%, rgba(246, 205, 110, 0.25), transparent 64%),
+    radial-gradient(680px 500px at 6% 110%, rgba(74, 105, 255, 0.34), transparent 64%),
+    linear-gradient(135deg, #070d23 0%, #0b173c 56%, #14235a 100%);
+}
+.page-hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.62;
+  background-image:
+    radial-gradient(1.3px 1.3px at 18% 24%, rgba(255, 255, 255, 0.7) 50%, transparent 52%),
+    radial-gradient(1px 1px at 72% 18%, rgba(255, 255, 255, 0.55) 50%, transparent 52%),
+    radial-gradient(1.6px 1.6px at 44% 72%, rgba(255, 255, 255, 0.45) 50%, transparent 52%),
+    radial-gradient(1px 1px at 88% 60%, rgba(255, 255, 255, 0.55) 50%, transparent 52%);
+  background-size: 260px 230px, 320px 270px, 380px 330px, 290px 300px;
+}
+.page-hero::after {
+  content: ""; position: absolute; right: -160px; top: -210px; width: 560px; height: 560px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(246, 205, 110, 0.22) 0%, rgba(246, 205, 110, 0.07) 38%, transparent 68%);
+  pointer-events: none;
+}
+.page-hero .wrap { position: relative; z-index: 1; }
+.eyebrow {
+  margin: 0 0 16px; color: #aebcf0; font-size: 11.5px; font-weight: 750;
+  letter-spacing: 0.17em; text-transform: uppercase;
+}
+.page-hero h1 {
+  margin: 0; max-width: 860px; color: #fff;
+  font-size: clamp(2.15rem, 4.8vw, 3.5rem); line-height: 1.13; letter-spacing: -0.038em; font-weight: 800;
+}
+.page-hero h1 .en {
+  display: block; margin-top: 11px; color: #b9c5ec; font-size: 0.49em; line-height: 1.25;
+  font-weight: 600; letter-spacing: -0.015em;
+}
+.hero-meta { margin: 20px 0 0; color: #aab6db; font-size: 13.5px; line-height: 1.65; }
+.lang-switch {
+  display: inline-flex; align-items: center; gap: 2px; margin-top: 20px; padding: 4px;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.lang-switch a {
+  display: inline-block; padding: 7px 16px; border-radius: 999px; color: #e8edff; font-size: 13px;
+  line-height: 1.2; font-weight: 700; text-decoration: none; transition: background 0.18s ease;
+}
+.lang-switch a:hover { background: rgba(255, 255, 255, 0.13); color: #fff; }
+
+/* Document body */
+.doc-card {
+  position: relative; margin-top: -62px; padding: clamp(22px, 4vw, 46px) clamp(20px, 4.4vw, 52px) 48px;
+  background: var(--surface); border: 1px solid rgba(224, 230, 242, 0.9); border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+.doc-body { color: var(--body); }
+.lang-section { scroll-margin-top: 92px; }
+.lang-section + .lang-section { margin-top: 54px; padding-top: 46px; border-top: 1px solid var(--line); }
+.doc-body .lang-section > h2 {
+  display: flex; align-items: center; gap: 14px; margin: 4px 0 22px;
+  color: var(--accent-ink); font-size: 12px; line-height: 1.4; font-weight: 800;
+  letter-spacing: 0.16em; text-transform: uppercase;
+}
+.doc-body .lang-section > h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.doc-body h2, .doc-body h3, .doc-body h4 { color: var(--ink); scroll-margin-top: 88px; }
+.doc-body h3 {
+  margin: 2.35rem 0 0.8rem; font-size: clamp(1.14rem, 1.8vw, 1.33rem); line-height: 1.4;
+  letter-spacing: -0.017em; font-weight: 750;
+}
+.doc-body .lang-section > h2 + h3 { margin-top: 1.45rem; }
+.doc-body h4 { margin: 1.7rem 0 0.55rem; font-size: 1.02rem; line-height: 1.5; font-weight: 700; }
+.doc-body p { margin: 0.78rem 0; }
+.doc-body p:first-child { margin-top: 0; }
+.doc-body strong { color: var(--ink); font-weight: 700; }
+.doc-body ul, .doc-body ol { margin: 0.75rem 0 1.15rem; padding-left: 1.35rem; }
+.doc-body li { margin: 0.5rem 0; padding-left: 0.18rem; }
+.doc-body li::marker { color: var(--accent); font-weight: 700; }
+.doc-body li > ul, .doc-body li > ol { margin-top: 0.35rem; margin-bottom: 0.35rem; }
+.doc-body a { color: var(--accent-ink); font-weight: 550; overflow-wrap: anywhere; }
+.doc-body a:hover { color: var(--accent); }
+.doc-body blockquote {
+  margin: 0 0 1.8rem; padding: 18px 20px; color: #2a3658; font-size: 15px; line-height: 1.75;
+  background: linear-gradient(135deg, #eef3ff, #f8faff); border: 1px solid #dfe7ff; border-left: 4px solid var(--accent);
+  border-radius: 14px;
+}
+.doc-body blockquote p { margin: 0; }
+.doc-body blockquote strong { color: var(--ink); }
+.doc-body hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+.doc-body .note { color: var(--muted); font-size: 14px; }
+.doc-body code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+
+/* Footer */
+.site-footer { margin-top: 76px; padding: 44px 0 30px; color: #aeb9d9; background: #070d24; }
+.footer-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 26px; flex-wrap: wrap; }
+.footer-brand { color: #fff; text-decoration: none; }
+.footer-brand:hover { color: #fff; }
+.footer-brand strong { color: #fff; }
+.footer-brand small { color: #8190b5; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; padding-top: 6px; }
+.footer-nav a { color: #d7def5; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.footer-nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
+.footer-note {
+  margin: 24px 0 0; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #8794b8; font-size: 12.5px; line-height: 1.75;
+}
+.footer-note + .footer-note { margin-top: 8px; padding-top: 0; border-top: 0; }
+.site-footer a { color: #d9e1f9; }
+.site-footer a:hover { color: #fff; }
+
+/* Landing: hero */
+.hero {
+  position: relative; overflow: hidden; color: #fff; padding: 82px 0 94px;
+  background:
+    radial-gradient(840px 500px at 78% 8%, rgba(247, 206, 111, 0.18), transparent 62%),
+    radial-gradient(720px 560px at -4% 106%, rgba(77, 107, 255, 0.36), transparent 64%),
+    linear-gradient(135deg, #060c21 0%, #0a163a 56%, #17275f 100%);
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.68;
+  background-image:
+    radial-gradient(1.4px 1.4px at 16% 26%, rgba(255, 255, 255, 0.75) 50%, transparent 52%),
+    radial-gradient(1px 1px at 66% 14%, rgba(255, 255, 255, 0.6) 50%, transparent 52%),
+    radial-gradient(1.6px 1.6px at 38% 78%, rgba(255, 255, 255, 0.5) 50%, transparent 52%),
+    radial-gradient(1px 1px at 92% 48%, rgba(255, 255, 255, 0.55) 50%, transparent 52%);
+  background-size: 290px 250px, 340px 290px, 420px 370px, 320px 310px;
+}
+.hero .wrap { position: relative; z-index: 1; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(300px, 0.88fr); align-items: center; gap: 50px; }
+.eyebrow.gold { color: #f4d78e; }
+.hero h1 {
+  margin: 0 0 22px; color: #fff; font-size: clamp(2.4rem, 5.6vw, 4.5rem); line-height: 1.08;
+  letter-spacing: -0.045em; font-weight: 820;
+}
+.hero h1 .en {
+  display: block; margin-top: 14px; color: #b9c5ec; font-size: 0.43em; line-height: 1.25;
+  font-weight: 600; letter-spacing: -0.015em;
+}
+.hero-sub { max-width: 58ch; margin: 0; color: #b9c5e8; font-size: clamp(15px, 1.5vw, 17px); line-height: 1.85; }
+.hero-sub + .hero-sub { margin-top: 6px; color: #94a3cc; font-size: 14px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 21px;
+  border: 1px solid transparent; border-radius: 999px; font-size: 14px; font-weight: 750; line-height: 1;
+  text-decoration: none; transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { color: #18203d; background: #f2d07f; box-shadow: 0 12px 32px rgba(242, 208, 127, 0.22); }
+.btn-primary:hover { color: #18203d; background: #ffe19d; }
+.btn-ghost { color: #edf1ff; background: rgba(255, 255, 255, 0.045); border-color: rgba(255, 255, 255, 0.22); }
+.btn-ghost:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
+.hero-art { min-width: 0; }
+.hero-moon { width: 100%; max-width: 470px; height: auto; margin-left: auto; filter: drop-shadow(0 28px 46px rgba(0, 0, 0, 0.28)); animation: moon-drift 9s ease-in-out infinite alternate; }
+@keyframes moon-drift { from { transform: translateY(0); } to { transform: translateY(-7px); } }
+
+/* Landing: sections and cards */
+.section { padding-top: 64px; }
+.section-head { max-width: 700px; margin-bottom: 28px; }
+.section-kicker { margin: 0 0 10px; color: var(--accent-ink); font-size: 11.5px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; }
+.section-head h2 { margin: 0 0 10px; color: var(--ink); font-size: clamp(1.75rem, 3.2vw, 2.45rem); line-height: 1.2; letter-spacing: -0.035em; font-weight: 800; }
+.section-head h2 .en { display: block; margin-top: 6px; color: var(--muted); font-size: 0.55em; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
+.section-head p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.8; }
+.link-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.link-card {
+  display: flex; flex-direction: column; min-height: 100%; padding: 26px;
+  color: var(--body); text-decoration: none; background: #fff; border: 1px solid var(--line); border-radius: 22px;
+  box-shadow: 0 8px 28px rgba(17, 30, 72, 0.045);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.link-card:hover { color: var(--body); border-color: #cfd9f3; box-shadow: 0 18px 42px rgba(17, 30, 72, 0.1); transform: translateY(-3px); }
+.card-icon { display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 18px; color: var(--accent); background: var(--accent-soft); border-radius: 14px; }
+.card-icon svg { width: 23px; height: 23px; }
+.link-card h3 { margin: 0; color: var(--ink); font-size: 1.24rem; line-height: 1.3; letter-spacing: -0.02em; font-weight: 800; }
+.link-card h3 .card-en { display: block; margin-top: 4px; color: var(--muted); font-size: 0.6em; font-weight: 600; letter-spacing: 0; }
+.link-card p { margin: 12px 0 20px; color: var(--muted); font-size: 14.5px; line-height: 1.75; }
+.card-cta { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; color: var(--accent-ink); font-size: 13.5px; font-weight: 750; }
+.card-cta span { transition: transform 0.18s ease; }
+.link-card:hover .card-cta span { transform: translateX(3px); }
+.fact-band {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0;
+  margin-top: 10px; padding: 8px 30px; color: #cfd8f3; border-radius: 26px;
+  background:
+    radial-gradient(520px 260px at 100% 0%, rgba(241, 205, 114, 0.12), transparent 70%),
+    linear-gradient(135deg, #080e25, #111e4a);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+.fact { padding: 26px 0; }
+.fact + .fact { padding-left: 26px; border-left: 1px solid rgba(255, 255, 255, 0.12); }
+.fact-kicker { margin: 0 0 7px; color: var(--gold); font-size: 10.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
+.fact h3 { margin: 0 0 4px; color: #fff; font-size: 1.06rem; line-height: 1.4; font-weight: 750; }
+.fact h3 .en { display: block; color: #90a0c8; font-size: 0.6em; font-weight: 600; letter-spacing: 0.01em; }
+.fact p { margin: 10px 0 0; color: #aebae0; font-size: 13.5px; line-height: 1.75; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-art { display: none; }
+  .hero { padding: 64px 0 76px; }
+  .link-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fact-band { grid-template-columns: 1fr; padding: 8px 26px; }
+  .fact + .fact { padding-left: 0; border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+}
+@media (max-width: 760px) {
+  .site-header .wrap { flex-wrap: nowrap; gap: 8px; min-height: 62px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 33px; height: 33px; border-radius: 10px; }
+  .brand-text small { display: none; }
+  .brand-text strong { font-size: 17px; }
+  .site-nav { flex: 1; justify-content: flex-end; overflow-x: auto; scrollbar-width: none; }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { padding: 7px 10px; font-size: 13px; }
+  .site-nav a small { display: none; }
+  .wrap { width: min(var(--max), calc(100% - 32px)); }
+  .page-hero { padding: 46px 0 86px; }
+  .page-hero h1 { font-size: clamp(2rem, 10vw, 2.9rem); }
+  .hero { padding: 52px 0 64px; }
+  .hero h1 { font-size: clamp(2.25rem, 11.5vw, 3.4rem); }
+  .hero-sub { font-size: 15px; }
+  .section { padding-top: 48px; }
+  .link-grid { grid-template-columns: 1fr; }
+  .link-card { padding: 22px; }
+  .doc-card { margin-top: -56px; border-radius: 22px; padding-top: 28px; }
+  .lang-section + .lang-section { margin-top: 42px; padding-top: 36px; }
+  .doc-body h3 { margin-top: 1.9rem; }
+  .footer-top { flex-direction: column; gap: 18px; }
+  .site-footer { margin-top: 56px; padding-top: 36px; }
+}
+@media (max-width: 380px) {
+  .site-nav a { padding-left: 8px; padding-right: 8px; }
+  .brand-text strong { font-size: 16px; }
+  .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+@media print {
+  body, body.doc-page, body.landing { background: #fff !important; color: #111; }
+  .site-header, .site-footer, .lang-switch, .skip-link, .hero-art { display: none !important; }
+  .page-hero, .hero { padding: 18px 0 24px !important; color: #111 !important; background: #fff !important; }
+  .page-hero::before, .page-hero::after, .hero::before { display: none !important; }
+  .page-hero h1, .page-hero h1 .en, .hero h1, .hero h1 .en, .hero-meta, .eyebrow { color: #111 !important; }
+  .doc-card { margin-top: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+  .doc-body a { color: #111; }
+  .lang-section + .lang-section { page-break-before: always; }
+}
+
+/* Contextual English lines inside bilingual cards and notes */
+.bi-en { display: block; margin-top: 4px; color: inherit; opacity: 0.82; }
+.section-head .bi-en { margin-top: 5px; }
+.link-card .bi-en { margin-top: 4px; }
+.fact .bi-en { margin-top: 3px; color: #91a0c8; opacity: 1; }
+
+</style>
+</head>
+<body class="doc-page">
+<a class="skip-link" href="#main">跳到主要内容 / Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="pay4sleep — 首页 / Home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0b1330"/><path d="M27.5 28.4A10.8 10.8 0 0 1 14 14.1a11.7 11.7 0 1 0 13.5 14.3Z" fill="#f1cd72"/></svg>
+      <span class="brand-text"><strong>pay4sleep</strong><small>Legal Center</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航 / Primary navigation">
+      <a href="index.html">首页<small>Home</small></a><a href="privacy.html" aria-current="page">隐私<small>Privacy</small></a><a href="terms.html">条款<small>Terms</small></a><a href="support.html">支持<small>Support</small></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">pay4sleep · Legal Center</p>
+      <h1>隐私政策<span class="en" lang="en">Privacy Policy</span></h1>
+      <p class="hero-meta">生效日期 / Effective date: 2026-12-21 · 运营者 / Operator: pay4sleep</p>
+      <nav class="lang-switch" aria-label="页面语言 / Page language">
+        <a href="#zh" lang="zh-CN">中文</a>
+        <a href="#en" lang="en">English</a>
+      </nav>
+    </div>
+  </section>
+  <div class="wrap">
+    <article class="doc-card doc-body">
+<div class="lang-section" id="zh" lang="zh-CN">
+
+<h2 id="中文">中文</h2>
+<blockquote>
+<p><strong>简要说明：</strong> pay4sleep 目前没有开发者运营的服务器，不会把你的计划、余额、每晚记录或购买记录发送给开发者。这些数据保存在你的设备上，并备份到本机钥匙串；如果你开启 iCloud 钥匙串，Apple 会按系统机制同步一份备份，开发者无法读取。登录是可选的：你可以使用 Sign in with Apple，也可以选择“先不登录，用本机账号继续”。App 不接入分析、广告或第三方 SDK，不读取你实际使用了哪些 App，也不收集浏览记录。订阅、充值和退款由 Apple App Store 处理；价格以 App Store 显示为准。你可以在设置中“删除账号并清除本机数据”（包括钥匙串备份），但该操作不会自动取消 App Store 订阅。</p>
+</blockquote>
+<h3 id="1-适用范围与运营者">1. 适用范围与运营者</h3>
+<p>本隐私政策（“本政策”）说明 pay4sleep iOS App（“App”）以及本法律信息网站（“网站”）如何处理与隐私有关的信息。在本政策中，“pay4sleep”“我们”指以 pay4sleep 品牌运营 App 和网站的运营者。</p>
+<p>本政策不适用于 Apple 提供的服务，包括 App Store、Sign in with Apple、iCloud 钥匙串、屏幕使用时间（Screen Time）和 Family Controls。Apple 对这些服务的处理适用 Apple 自己的条款和隐私政策。</p>
+<h3 id="2-在设备本地处理的-app-数据">2. 在设备本地处理的 App 数据</h3>
+<p>App 在设备本地处理并保存以下信息，用于让你设置睡眠计划、计算 credit、完成锁机与结算以及恢复购买：</p>
+<ul>
+<li>你的睡眠计划与设置，包括就寝时间、起床时间、待生效的修改、时区以及锁机安排；</li>
+<li>你在系统 App 选择器中选定的白名单结果（以系统 token 形式保存）以及你设置的扣减档位；</li>
+<li>你的 credit 余额、流水、每晚达标或未达标记录、连续记录、里程碑奖励和计划状态；</li>
+<li>你使用 Sign in with Apple 时 Apple 返回的用户标识，以及你在 App 内自行设置的昵称（如有）；</li>
+<li>App Store 交易状态和发放 credit、恢复购买所需的交易标识（由 StoreKit 提供）；</li>
+<li>通知设置、本地提醒内容，以及用于排查锁机或结算问题而生成的本机事件/诊断日志。</li>
+</ul>
+<p>这些信息由 App 在你的设备上处理。我们目前没有供 App 使用的开发者服务器，不会收到、存储或查看上述 App 数据。</p>
+<p>我们不会通过 App 收集你的 Apple 账户姓名或邮箱。使用 Sign in with Apple 时，App 只请求并保存 Apple 返回的用户标识，不请求姓名和邮箱；你在 App 内设置的昵称也仅保存在本机。</p>
+<h3 id="3-存储位置备份与-icloud-钥匙串">3. 存储位置、备份与 iCloud 钥匙串</h3>
+<p>App 的计划、余额、记录、设置和交易状态保存在设备的 Application Support 目录中。App 还会把一份备份写入本机钥匙串；当你开启 iCloud 钥匙串时，App 会把一份精简备份写入可由 iCloud 钥匙串同步的钥匙串条目，由 Apple 按你的设置在该 Apple 账户的设备之间同步。该同步由 Apple 运营并受 Apple 的条款和隐私政策约束，开发者没有权限读取，也无法从 Apple 获取。</p>
+<p>关闭 iCloud 钥匙串时，这份备份只保留在你的设备上。除上述钥匙串备份（包括开启 iCloud 钥匙串时 Apple 的系统同步）外，App 没有开发者运营的跨设备同步，也不会通过我们的服务把 App 数据传输到其他设备。</p>
+<p>在 iOS 上，钥匙串中的备份可能不会随 App 卸载自动删除，具体以系统行为为准。因此，删除 App 后重新安装时，App 可能恢复之前的计划、余额和记录。本地 Application Support 目录中的数据会随 App 被删除而由系统移除；iCloud 钥匙串中的副本受 Apple 的机制和你的 Apple 账户设置控制。要同时清除本机和钥匙串中的备份，请使用第 11 条所述的 App 内删除功能，而不是只卸载 App。</p>
+<h3 id="4-sign-in-with-apple-与本机账号可选">4. Sign in with Apple 与本机账号（可选）</h3>
+<p>使用 App 不要求必须登录。你可以选择 Sign in with Apple，也可以选择“先不登录，用本机账号继续”。Sign in with Apple 的登录流程由 Apple 处理；如果你使用 Sign in with Apple，App 只在本机保存 Apple 返回的用户标识，不请求姓名和邮箱，不接触你的 Apple 账户密码或其他 Apple 账户凭证。该标识用于识别本机账户，并随本机或 iCloud 钥匙串备份保存。选择本机账号时，App 不保存 Apple 用户标识。</p>
+<p>我们不把这些信息发送给开发者服务器，因为目前没有这样的服务器。Apple 对登录流程的处理适用 Apple 的隐私政策。</p>
+<h3 id="5-屏幕使用时间与-family-controls">5. 屏幕使用时间与 Family Controls</h3>
+<p>为了实现锁机，App 会请求你授权屏幕使用时间/Family Controls，并通过系统 App 选择器让你选择要放行的 App。系统交给 App 的是不透明的系统 token，而不是应用使用记录。这些 token 只保存在本机和 App Group 中，供 App 与系统扩展在你的睡眠时段设置限制。</p>
+<p>App 无法通过这些 token 读取你实际使用了哪些 App，也不读取浏览历史、网站访问记录、键盘输入或屏幕内容。App 只会处理锁机是否触发、何时解锁以及本机结算结果等由 App 和系统扩展产生的事件，用于计算计划和展示记录。</p>
+<p>App 不连接 Apple 健康（HealthKit），也不会把睡眠计划或记录写入健康 App。睡眠计划与执行记录仅用于 App 内的计划功能，不用于医疗或广告目的。</p>
+<h3 id="6-购买与交易">6. 购买与交易</h3>
+<p>订阅、充值、退款和订阅管理由 Apple App Store 处理。我们不会收到或保存你的支付卡号、账单地址或 Apple 账户凭证。</p>
+<p>订阅和充值的价格以 App Store 在你购买或续订时显示的价格为准。充值仅提供 30、60、90、120、360 credit 的固定档位。</p>
+<p>为了发放订阅 credit、确认充值到账、恢复 Apple 订阅及显示订阅状态，App 会在本机处理 StoreKit/App Store 返回的交易状态和交易标识，并将必要信息保存在本机（含钥匙串备份）。由于没有开发者服务器，订阅是否有效、是否自动续费以及何时到期，以 App Store 的交易信息和 App 的本地同步结果为准。</p>
+<h3 id="7-我们不会做的事">7. 我们不会做的事</h3>
+<ul>
+<li>我们不运营用于 App 账户、计划、余额或每晚记录的服务器，也不会把这些 App 数据传输给开发者。</li>
+<li>不接入第三方分析、广告、归因或其他第三方 SDK，也不使用 App 内行为数据做广告画像。</li>
+<li>我们不会出售、出租、交易或向第三方共享你的 App 数据。</li>
+<li>我们不会跨其他公司的 App 或网站追踪你，也不会收集你的浏览历史。</li>
+<li>除本政策所述的钥匙串备份（包括 iCloud 钥匙串的系统同步）外，我们不提供由开发者运营的跨设备同步。</li>
+<li>我们不会通过 App 读取你实际使用了哪些 App；系统只提供用于设置限制的不透明 token。</li>
+</ul>
+<h3 id="8-第三方服务">8. 第三方服务</h3>
+<p>App 使用 Apple 提供的系统框架和服务，包括 Sign in with Apple、App Store/StoreKit、iCloud 钥匙串、屏幕使用时间与 Family Controls。Apple 对这些服务的处理适用 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。除 Apple 的系统服务外，App 不集成第三方分析、广告或类似 SDK。</p>
+<h3 id="9-本网站与-github-issues">9. 本网站与 GitHub Issues</h3>
+<p>本网站是静态法律信息页面，不含 Cookie、分析工具、广告或第三方追踪脚本，也不加载外部字体、图片、脚本或其他资源。网站由 GitHub Pages 托管；GitHub 作为托管服务方，可能依 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a> 处理访问网站时产生的技术信息（例如 IP 地址、浏览器类型、访问时间和所请求的页面）。</p>
+<p>如果你通过 GitHub Issues 联系我们，你在 Issue 中提交的内容是公开的，GitHub 会处理这些内容，我们也能够查看。请不要在公开 Issue 中发布 Apple ID、订单号、设备标识或其他敏感信息。我们仅将这些内容用于处理你提出的问题；如需删除你发布的内容，可依 GitHub 的机制操作或联系我们。</p>
+<p>本网站可能链接到 Apple、GitHub 等第三方网站，这些网站有自己的隐私做法，不受本政策控制。</p>
+<h3 id="10-安全">10. 安全</h3>
+<p>由于 App 数据保存在本机、并由 Apple 的钥匙串机制保护，安全主要依赖你的设备、设备密码、Apple 账户以及 Apple 的系统安全机制。开启 iCloud 钥匙串时，Apple 会按其机制加密和同步备份。任何存储或传输方式都不能保证绝对安全。</p>
+<p>请妥善保管设备密码、Apple 账户和受信任设备。能够解锁你的设备或访问你的 Apple 账户的人，可能看到 App 的本机数据或钥匙串备份。由于没有开发者服务器，我们无法重置或恢复你的 App 余额和记录；请自行保管备份与设备。</p>
+<h3 id="11-保留与删除">11. 保留与删除</h3>
+<p>只要 App 仍安装在设备上，App 数据就会保留在本机，直到你在 App 内更新、覆盖、使用删除功能或删除 App/清除系统数据。单纯卸载 App 时，Application Support 中的数据通常会被系统删除，但钥匙串备份可能仍然保留，重新安装后可能恢复。要同时清除本机和钥匙串中的账号备份，请使用 App 内的“删除账号并清除本机数据”功能，而不是只卸载 App。</p>
+<p><strong>删除账号并清除本机数据。</strong> 你可以在 App 设置的“删除账号并清除本机数据”中发起删除。确认后，App 会删除本机 Application Support 中的账号存档（包括睡眠计划与设置、credit 余额与流水、每晚记录、昵称、Sign in with Apple 用户标识（如有）以及本机保存的交易/订阅状态）、App Group 中与锁机有关的共享数据、本机事件/诊断日志和待处理的本地提醒，并删除 App 写入本机钥匙串的账号备份，以及该备份在 iCloud 钥匙串中的副本。删除完成后，这些数据将无法恢复，我们也没有服务器副本可以恢复；如要继续使用，需要重新设置计划。未使用的 credit 也会随本地数据清除而失效，不能提现、转让、兑换或恢复。</p>
+<p><strong>删除账号不会取消订阅。</strong> 删除账号并清除本机数据不会取消你的 Apple App Store 订阅，也不会改变 Apple 保存的购买、账单或退款记录。订阅仍会按 Apple 的规则续费，直到你在 App Store 的订阅管理中取消。删除后，你仍可通过 App Store 管理订阅。具体见<a href="terms.html">使用条款</a>第 6 条和<a href="support.html">支持页面</a>。</p>
+<p>我们目前没有保存上述 App 数据的服务器，也没有访问你的设备或 Apple 钥匙串的权限，因此除 App 内的删除功能外，我们无法查看、恢复或代为删除这些数据。如你在删除过程中遇到问题，或希望依适用法律行使权利，请通过本政策末尾的 GitHub Issues 联系我们。我们会在适用法律要求的范围内回应。</p>
+<h3 id="12-你的权利">12. 你的权利</h3>
+<p>取决于你所在地区的法律，你可能有权访问、更正、删除、限制或反对处理你的个人信息，或要求数据可携带。由于我们不在服务器上保存你的 App 数据，我们通常无法查询、提供、更正或删除这些本机数据；你可以直接在设备上操作，也可以通过 App 的“删除账号并清除本机数据”功能清除本机存档和钥匙串备份（详见第 11 条）。对于你主动在 GitHub Issues 中提交的内容，我们按本政策第 9 条处理。</p>
+<p>如需提出隐私问题或请求，请通过 GitHub Issues 联系我们。为保护你自己和他人，请不要在公开 Issue 中发布敏感信息；出于验证需要，我们可能需要你进一步说明，但由于没有账户服务器，我们可能无法识别你的本机 App 账户。</p>
+<h3 id="13-儿童">13. 儿童</h3>
+<p>App 不面向儿童设计。我们不会通过 App 有意收集儿童个人信息；由于 App 不会把计划、余额或记录发送给我们，我们无法识别或持有此类信息。未达到所在地区数字同意年龄的用户，应在父母或监护人同意和指导下使用 App；订阅、充值及其取消应由 Apple 账户持有人按 Apple 的规则操作。</p>
+<h3 id="14-政策更新">14. 政策更新</h3>
+<p>我们可能不时更新本政策，以反映 App 功能、系统能力、法律要求或数据处理方式的变化。更新后的政策会在本页面发布，并标注新的生效日期。对重大变化，我们会在合理可行时通过 App 或本网站作出提示；如适用法律要求取得同意，我们会另行取得同意。在适用法律允许的范围内，你继续使用 App 或网站即表示接受更新后的政策。</p>
+<h3 id="15-联系我们">15. 联系我们</h3>
+<p>运营者：pay4sleep</p>
+<p>联系渠道：GitHub Issues（<a href="https://github.com/Alert-Wang/pay4sleep-legal/issues">https://github.com/Alert-Wang/pay4sleep-legal/issues</a></p>
+<p>请避免在公开 Issue 中发布敏感信息。我们无法通过 GitHub Issues 处理付款、取消订阅或退款请求；这些事项请直接通过 Apple App Store 或 Apple 支持处理。</p>
+<h3 id="16-语言">16. 语言</h3>
+<p>本政策以中文和英文发布。两种文本如有不一致，以中文文本为准，但适用法律另有要求的除外。</p>
+</div>
+
+<div class="lang-section" id="en" lang="en">
+
+<h2 id="english">English</h2>
+<blockquote>
+<p><strong>In short:</strong> pay4sleep currently has no developer-operated server, and we do not receive your plan, balance, night records or purchase records. That data is stored on your device and backed up in the local keychain. If you have iCloud Keychain enabled, Apple syncs a backup copy under its system mechanisms; we cannot read it. Signing in is optional: you can use Sign in with Apple or choose "Continue without signing in" to use a local account. The App has no analytics, advertising or third-party SDKs, cannot see which apps you actually use, and does not collect browsing history. Subscriptions, top-ups and refunds are handled by Apple's App Store, and prices are those shown by the App Store. You can use "Delete account and local data" in Settings (including keychain backups), but that action does not automatically cancel an App Store subscription.</p>
+</blockquote>
+<h3 id="1-scope-and-operator">1. Scope and Operator</h3>
+<p>This Privacy Policy (the "Policy") explains how privacy-related information is handled by the pay4sleep iOS App (the "App") and this legal information website (the "Website"). In this Policy, "pay4sleep", "we", "us" and "our" refer to the operator of the App and the Website under the pay4sleep brand.</p>
+<p>This Policy does not apply to services provided by Apple, including the App Store, Sign in with Apple, iCloud Keychain, Screen Time and Family Controls. Apple's handling of those services is governed by Apple's own terms and privacy policy.</p>
+<h3 id="2-app-data-processed-on-your-device">2. App Data Processed on Your Device</h3>
+<p>The App processes and stores the following information locally on your device so that you can set a sleep plan, calculate credit, operate locking and settlement, and restore purchases:</p>
+<ul>
+<li>Your sleep plan and settings, including bedtime, wake-up time, pending changes, time zone and lock schedule;</li>
+<li>Your allow-list selections made in the system app picker (stored as system tokens) and your chosen deduction settings;</li>
+<li>Your credit balance, ledger, night-by-night success or failure records, streak records, milestone rewards and plan status;</li>
+<li>The user identifier returned by Apple when you use Sign in with Apple, and any nickname you choose within the App;</li>
+<li>App Store transaction status and transaction identifiers provided by StoreKit that are needed to issue credit and restore purchases;</li>
+<li>Notification settings, local reminder content, and local event/diagnostic logs generated to help troubleshoot locking or settlement issues.</li>
+</ul>
+<p>This information is processed by the App on your device. We currently do not operate any developer server for the App, and we do not receive, store or view this App data.</p>
+<p>We do not collect your Apple Account name or email through the App. When you use Sign in with Apple, the App requests and stores only the user identifier returned by Apple; it does not request your name or email. Any nickname you set in the App is stored only on your device.</p>
+<h3 id="3-storage-backups-and-icloud-keychain">3. Storage, Backups and iCloud Keychain</h3>
+<p>Your plan, balance, records, settings and transaction status are stored in the device's Application Support directory. The App also writes a backup to the local keychain. When iCloud Keychain is enabled, the App writes a reduced backup to a keychain item that iCloud Keychain can sync, and Apple may sync it between devices signed in to the same Apple Account according to your settings. That sync is operated by Apple and governed by Apple's terms and privacy policy. We have no ability to read it and cannot obtain it from Apple.</p>
+<p>When iCloud Keychain is disabled, this backup remains only on your device. Apart from the keychain backups described in this Policy (including Apple's system sync when iCloud Keychain is enabled), the App has no developer-operated cross-device sync and does not transfer App data to other devices through any service of ours.</p>
+<p>On iOS, keychain backups may not be automatically deleted when an app is removed, depending on system behavior. As a result, after you delete and reinstall the App, the App may restore your previous plan, balance and records. Data in the local Application Support directory is removed by the system when the App is deleted. Copies in iCloud Keychain are controlled by Apple's mechanisms and your Apple Account settings. To clear both the local and keychain copies, use the in-App deletion feature described in Section 11 instead of only uninstalling the App.</p>
+<h3 id="4-sign-in-with-apple-and-local-accounts-optional">4. Sign in with Apple and Local Accounts (Optional)</h3>
+<p>Signing in is not required to use the App. You can use Sign in with Apple or choose "Continue without signing in" to use a local account. Sign in with Apple is handled by Apple. If you use it, the App stores only the user identifier returned by Apple on your device; it does not request your name or email and does not receive your Apple Account password or other Apple Account credentials. That identifier is used to identify the local account and is included in the local or iCloud Keychain backup. If you choose a local account, the App does not store an Apple user identifier.</p>
+<p>We do not send this information to a developer server, because no such server currently exists. Apple's handling of the sign-in flow is subject to Apple's privacy policy.</p>
+<h3 id="5-screen-time-and-family-controls">5. Screen Time and Family Controls</h3>
+<p>To provide locking, the App asks you to authorize Screen Time/Family Controls and lets you select the apps you want to allow through the system app picker. The system gives the App opaque system tokens, not app usage records. Those tokens are stored only on your device and in the App Group so that the App and its system extensions can set restrictions during your sleep hours.</p>
+<p>The App cannot use those tokens to see which apps you actually use. It does not read your browsing history, website visits, keyboard input or screen contents. The App only processes events produced by the App and its system extensions, such as whether locking was triggered, when it was unlocked, and local settlement results, in order to operate the plan and show your records.</p>
+<p>The App does not connect to Apple Health (HealthKit) and does not write sleep plans or records to the Health app. Sleep plans and execution records are used only for the App's planning features and are not used for medical or advertising purposes.</p>
+<h3 id="6-purchases-and-transactions">6. Purchases and Transactions</h3>
+<p>Subscriptions, top-ups, refunds and subscription management are handled by Apple's App Store. We do not receive or store your payment card number, billing address or Apple Account credentials.</p>
+<p>Subscription and top-up prices are those shown by the App Store when you purchase or renew. Top-ups are offered only in fixed packs of 30, 60, 90, 120 and 360 credit.</p>
+<p>To issue subscription credit, confirm top-ups, restore an Apple subscription and display subscription status, the App processes transaction status and transaction identifiers returned by StoreKit/the App Store on your device and stores the necessary information locally (including in keychain backups). Because there is no developer server, whether a subscription is active, whether it auto-renews and when it expires depend on App Store transaction information and the App's local synchronization.</p>
+<h3 id="7-what-we-do-not-do">7. What We Do Not Do</h3>
+<ul>
+<li>We do not operate a server for App accounts, plans, balances or night records, and we do not transmit that App data to the developer.</li>
+<li>We do not integrate third-party analytics, advertising, attribution or other third-party SDKs, and we do not use in-App behavior data for advertising profiles.</li>
+<li>We do not sell, rent, trade or share your App data with third parties.</li>
+<li>We do not track you across other companies' apps or websites and do not collect your browsing history.</li>
+<li>Apart from the keychain backups described in this Policy (including Apple's iCloud Keychain system sync), we do not provide any developer-operated cross-device sync.</li>
+<li>We do not read which apps you actually use; the system provides only opaque tokens used to configure restrictions.</li>
+</ul>
+<h3 id="8-third-party-services">8. Third-Party Services</h3>
+<p>The App uses system frameworks and services provided by Apple, including Sign in with Apple, App Store/StoreKit, iCloud Keychain, Screen Time and Family Controls. Apple's handling of those services is subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Other than Apple's system services, the App does not integrate third-party analytics, advertising or similar SDKs.</p>
+<h3 id="9-this-website-and-github-issues">9. This Website and GitHub Issues</h3>
+<p>This Website is a static legal information site. It contains no cookies, analytics tools, advertising or third-party tracking scripts, and it does not load external fonts, images, scripts or other resources. The Website is hosted on GitHub Pages. As the hosting provider, GitHub may process technical information generated when you visit the site (such as IP address, browser type, access time and requested page) in accordance with the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<p>If you contact us through GitHub Issues, the content you submit in an issue is public, is processed by GitHub and can be viewed by us. Please do not post your Apple ID, order numbers, device identifiers or other sensitive information in a public issue. We use that content only to respond to your request. You may remove content you posted through GitHub's mechanisms or contact us.</p>
+<p>This Website may link to third-party websites such as Apple and GitHub. Those websites have their own privacy practices, which are not controlled by this Policy.</p>
+<h3 id="10-security">10. Security</h3>
+<p>Because App data is stored locally and protected by Apple's keychain mechanisms, security depends primarily on your device, device passcode, Apple Account and Apple's system security. When iCloud Keychain is enabled, Apple encrypts and syncs backups under its own mechanisms. No method of storage or transmission can be guaranteed to be completely secure.</p>
+<p>Please protect your device passcode, Apple Account and trusted devices. Anyone who can unlock your device or access your Apple Account may be able to see local App data or keychain backups. Because there is no developer server, we cannot reset or restore your App balance or records; keep your device and backups safe.</p>
+<h3 id="11-retention-and-deletion">11. Retention and Deletion</h3>
+<p>App data remains on your device for as long as the App is installed, until you change or overwrite it in the App, use the deletion feature, or delete the App or erase system data. Simply uninstalling the App normally removes data in the Application Support directory, but keychain backups may remain and may be restored if you reinstall the App. To clear both the local and keychain account backups, use "Delete account and local data" in the App rather than only uninstalling.</p>
+<p><strong>Delete account and local data.</strong> You can start deletion from the App's Settings using "Delete account and local data". Once confirmed, the App deletes the account archive in local Application Support (including the sleep plan and settings, credit balance and ledger, night records, nickname, Sign in with Apple user identifier (if any), and locally stored transaction/subscription status), shared App Group data used for locking, local event/diagnostic logs and pending local reminders, the account backup it wrote to the local keychain, and the copy of that backup in iCloud Keychain. After deletion, this data cannot be recovered, and we have no server copy from which to restore it; to use the App again, you will need to set up a plan again. Unused credit is also lost with the local data and cannot be withdrawn, transferred, exchanged or restored.</p>
+<p><strong>Deleting your account does not cancel your subscription.</strong> "Delete account and local data" does not cancel your Apple App Store subscription and does not change purchase, billing or refund records held by Apple. The subscription will continue to renew under Apple's rules until you cancel it in your App Store subscription settings. After deletion, you can still manage your subscription through the App Store. See Section 6 of the <a href="terms.html">Terms of Use</a> and the <a href="support.html">Support page</a>.</p>
+<p>We currently do not operate a server holding the App data described above, and we have no access to your device or Apple Keychain. Apart from the in-App deletion feature, we therefore cannot view, recover or delete that data on your behalf. If you encounter a problem during deletion or wish to exercise rights under applicable law, contact us through GitHub Issues as described at the end of this Policy. We will respond as required by applicable law.</p>
+<h3 id="12-your-rights">12. Your Rights</h3>
+<p>Depending on where you live, you may have rights to access, correct, delete, restrict or object to the processing of your personal information, or to request data portability. Because we do not keep your App data on a server, we generally cannot look up, provide, correct or delete that local data; you can act directly on your device, including through the "Delete account and local data" feature described in Section 11. Content you voluntarily submit in GitHub Issues is handled as described in Section 9.</p>
+<p>To raise a privacy question or request, contact us through GitHub Issues. To protect yourself and others, do not post sensitive information in a public issue. We may need you to clarify your request, and because there is no account server, we may not be able to identify your local App account.</p>
+<h3 id="13-children">13. Children</h3>
+<p>The App is not directed to children. We do not knowingly collect children's personal information through the App; because the App does not send plans, balances or records to us, we cannot identify or hold such information. Users below the digital age of consent in their jurisdiction should use the App with the consent and guidance of a parent or guardian. Subscriptions, top-ups and cancellations must be handled by the Apple Account holder under Apple's rules.</p>
+<h3 id="14-changes-to-this-policy">14. Changes to This Policy</h3>
+<p>We may update this Policy from time to time to reflect changes in App features, system capabilities, legal requirements or data practices. Updated versions will be posted on this page with a new effective date. For material changes, we will provide notice through the App or this Website where reasonably practicable; where applicable law requires consent, we will obtain it separately. To the extent permitted by applicable law, your continued use of the App or the Website after an update means you accept the updated Policy.</p>
+<h3 id="15-contact-us">15. Contact Us</h3>
+<p>Operator: pay4sleep</p>
+<p>Contact channel: GitHub Issues (<a href="https://github.com/Alert-Wang/pay4sleep-legal/issues">https://github.com/Alert-Wang/pay4sleep-legal/issues</a>)</p>
+<p>Please avoid posting sensitive information in public issues. We cannot process payments, subscription cancellations or refund requests through GitHub Issues; please handle those matters directly through Apple's App Store or Apple Support.</p>
+<h3 id="16-language">16. Language</h3>
+<p>This Policy is published in Chinese and English. If the two versions differ, the Chinese version prevails, except where applicable law requires otherwise.</p>
+</div>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="index.html" aria-label="pay4sleep — 首页 / Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0b1330"/><path d="M27.5 28.4A10.8 10.8 0 0 1 14 14.1a11.7 11.7 0 1 0 13.5 14.3Z" fill="#f1cd72"/></svg>
+        <span class="brand-text"><strong>pay4sleep</strong><small>Legal Center</small></span>
+      </a>
+      <nav class="footer-nav" aria-label="页脚导航 / Footer navigation">
+        <a href="index.html">首页 / Home</a><a href="privacy.html">隐私 / Privacy</a><a href="terms.html">条款 / Terms</a><a href="support.html">支持 / Support</a>
+      </nav>
+    </div>
+    <p class="footer-note">生效日期 / Effective date: 2026-12-21 · 运营者 / Operator: pay4sleep</p>
+    <p class="footer-note">本网站为 pay4sleep 的法律与隐私信息页面。使用 App 还须遵守 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准 EULA</a>。/ This site provides legal and privacy information for pay4sleep. Use of the App is also subject to <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard EULA</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

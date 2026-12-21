@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#070d24">
+<title>使用条款与订阅条款 / Terms of Use | pay4sleep</title>
+<meta name="description" content="pay4sleep 使用条款与订阅条款（中英双语）：US$30/月自动续订、取消与在 App Store 管理订阅、退款、credit 规则、Apple 标准 EULA。">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiMwYjEzMzAiLz48cGF0aCBkPSJNNDQgNDUuNUExOCAxOCAwIDAgMSAyMiAyMi41IDE5IDE5IDAgMSAwIDQ0IDQ1LjVaIiBmaWxsPSIjZjFjZDcyIi8+PC9zdmc+">
+<style>
+/* pay4sleep legal site — shared styles, fully self-contained */
+:root {
+  --bg: #f5f7fc;
+  --surface: #ffffff;
+  --ink: #111b35;
+  --body: #35415c;
+  --muted: #68738e;
+  --line: #e3e8f2;
+  --line-soft: #edf1f8;
+  --accent: #3355e6;
+  --accent-ink: #2641be;
+  --accent-soft: #eef2ff;
+  --gold: #f1cd72;
+  --navy: #070d24;
+  --navy-2: #101d4a;
+  --shadow: 0 24px 64px rgba(13, 29, 68, 0.09);
+  --max: 1080px;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  color: var(--body);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.78;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.doc-page { background: linear-gradient(180deg, #f7f9fe 0%, #f3f6fc 60%, #f5f7fc 100%); }
+body.landing { background: #f5f7fc; }
+::selection { background: #dfe6ff; color: #12214f; }
+img, svg { display: block; max-width: 100%; }
+a { color: var(--accent-ink); text-decoration-thickness: 0.08em; text-underline-offset: 0.18em; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 3px solid rgba(51, 85, 230, 0.45); outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+.skip-link {
+  position: absolute; left: -9999px; top: 0; z-index: 100;
+  background: #fff; color: var(--ink); padding: 10px 16px; border-radius: 0 0 12px 0;
+  text-decoration: none; font-weight: 700;
+}
+.skip-link:focus { left: 0; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom: 1px solid rgba(216, 223, 238, 0.8);
+  -webkit-backdrop-filter: saturate(160%) blur(16px);
+  backdrop-filter: saturate(160%) blur(16px);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 68px;
+}
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; flex: 0 0 auto; }
+.brand:hover { color: var(--ink); }
+.brand-mark { width: 36px; height: 36px; border-radius: 11px; box-shadow: 0 5px 14px rgba(15, 32, 82, 0.18); flex: 0 0 auto; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+.brand-text strong { font-size: 18px; letter-spacing: -0.025em; font-weight: 800; }
+.brand-text small { font-size: 9.5px; color: var(--muted); letter-spacing: 0.15em; text-transform: uppercase; margin-top: 4px; font-weight: 700; }
+.site-nav { display: flex; align-items: center; gap: 2px; min-width: 0; }
+.site-nav a {
+  display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap;
+  color: var(--body); font-size: 14px; font-weight: 650; text-decoration: none;
+  padding: 8px 12px; border-radius: 999px; transition: background 0.18s ease, color 0.18s ease;
+}
+.site-nav a small { font-size: 10px; color: var(--muted); font-weight: 600; letter-spacing: 0.02em; }
+.site-nav a:hover { background: #ecf0fb; color: var(--ink); }
+.site-nav a:hover small { color: var(--muted); }
+.site-nav a[aria-current="page"] { background: var(--ink); color: #fff; }
+.site-nav a[aria-current="page"] small { color: rgba(255, 255, 255, 0.66); }
+
+/* Shared page hero */
+.page-hero {
+  position: relative; overflow: hidden; color: #fff;
+  padding: 64px 0 100px;
+  background:
+    radial-gradient(760px 420px at 88% -14%, rgba(246, 205, 110, 0.25), transparent 64%),
+    radial-gradient(680px 500px at 6% 110%, rgba(74, 105, 255, 0.34), transparent 64%),
+    linear-gradient(135deg, #070d23 0%, #0b173c 56%, #14235a 100%);
+}
+.page-hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.62;
+  background-image:
+    radial-gradient(1.3px 1.3px at 18% 24%, rgba(255, 255, 255, 0.7) 50%, transparent 52%),
+    radial-gradient(1px 1px at 72% 18%, rgba(255, 255, 255, 0.55) 50%, transparent 52%),
+    radial-gradient(1.6px 1.6px at 44% 72%, rgba(255, 255, 255, 0.45) 50%, transparent 52%),
+    radial-gradient(1px 1px at 88% 60%, rgba(255, 255, 255, 0.55) 50%, transparent 52%);
+  background-size: 260px 230px, 320px 270px, 380px 330px, 290px 300px;
+}
+.page-hero::after {
+  content: ""; position: absolute; right: -160px; top: -210px; width: 560px; height: 560px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(246, 205, 110, 0.22) 0%, rgba(246, 205, 110, 0.07) 38%, transparent 68%);
+  pointer-events: none;
+}
+.page-hero .wrap { position: relative; z-index: 1; }
+.eyebrow {
+  margin: 0 0 16px; color: #aebcf0; font-size: 11.5px; font-weight: 750;
+  letter-spacing: 0.17em; text-transform: uppercase;
+}
+.page-hero h1 {
+  margin: 0; max-width: 860px; color: #fff;
+  font-size: clamp(2.15rem, 4.8vw, 3.5rem); line-height: 1.13; letter-spacing: -0.038em; font-weight: 800;
+}
+.page-hero h1 .en {
+  display: block; margin-top: 11px; color: #b9c5ec; font-size: 0.49em; line-height: 1.25;
+  font-weight: 600; letter-spacing: -0.015em;
+}
+.hero-meta { margin: 20px 0 0; color: #aab6db; font-size: 13.5px; line-height: 1.65; }
+.lang-switch {
+  display: inline-flex; align-items: center; gap: 2px; margin-top: 20px; padding: 4px;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.lang-switch a {
+  display: inline-block; padding: 7px 16px; border-radius: 999px; color: #e8edff; font-size: 13px;
+  line-height: 1.2; font-weight: 700; text-decoration: none; transition: background 0.18s ease;
+}
+.lang-switch a:hover { background: rgba(255, 255, 255, 0.13); color: #fff; }
+
+/* Document body */
+.doc-card {
+  position: relative; margin-top: -62px; padding: clamp(22px, 4vw, 46px) clamp(20px, 4.4vw, 52px) 48px;
+  background: var(--surface); border: 1px solid rgba(224, 230, 242, 0.9); border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+.doc-body { color: var(--body); }
+.lang-section { scroll-margin-top: 92px; }
+.lang-section + .lang-section { margin-top: 54px; padding-top: 46px; border-top: 1px solid var(--line); }
+.doc-body .lang-section > h2 {
+  display: flex; align-items: center; gap: 14px; margin: 4px 0 22px;
+  color: var(--accent-ink); font-size: 12px; line-height: 1.4; font-weight: 800;
+  letter-spacing: 0.16em; text-transform: uppercase;
+}
+.doc-body .lang-section > h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.doc-body h2, .doc-body h3, .doc-body h4 { color: var(--ink); scroll-margin-top: 88px; }
+.doc-body h3 {
+  margin: 2.35rem 0 0.8rem; font-size: clamp(1.14rem, 1.8vw, 1.33rem); line-height: 1.4;
+  letter-spacing: -0.017em; font-weight: 750;
+}
+.doc-body .lang-section > h2 + h3 { margin-top: 1.45rem; }
+.doc-body h4 { margin: 1.7rem 0 0.55rem; font-size: 1.02rem; line-height: 1.5; font-weight: 700; }
+.doc-body p { margin: 0.78rem 0; }
+.doc-body p:first-child { margin-top: 0; }
+.doc-body strong { color: var(--ink); font-weight: 700; }
+.doc-body ul, .doc-body ol { margin: 0.75rem 0 1.15rem; padding-left: 1.35rem; }
+.doc-body li { margin: 0.5rem 0; padding-left: 0.18rem; }
+.doc-body li::marker { color: var(--accent); font-weight: 700; }
+.doc-body li > ul, .doc-body li > ol { margin-top: 0.35rem; margin-bottom: 0.35rem; }
+.doc-body a { color: var(--accent-ink); font-weight: 550; overflow-wrap: anywhere; }
+.doc-body a:hover { color: var(--accent); }
+.doc-body blockquote {
+  margin: 0 0 1.8rem; padding: 18px 20px; color: #2a3658; font-size: 15px; line-height: 1.75;
+  background: linear-gradient(135deg, #eef3ff, #f8faff); border: 1px solid #dfe7ff; border-left: 4px solid var(--accent);
+  border-radius: 14px;
+}
+.doc-body blockquote p { margin: 0; }
+.doc-body blockquote strong { color: var(--ink); }
+.doc-body hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+.doc-body .note { color: var(--muted); font-size: 14px; }
+.doc-body code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+
+/* Footer */
+.site-footer { margin-top: 76px; padding: 44px 0 30px; color: #aeb9d9; background: #070d24; }
+.footer-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 26px; flex-wrap: wrap; }
+.footer-brand { color: #fff; text-decoration: none; }
+.footer-brand:hover { color: #fff; }
+.footer-brand strong { color: #fff; }
+.footer-brand small { color: #8190b5; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; padding-top: 6px; }
+.footer-nav a { color: #d7def5; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.footer-nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
+.footer-note {
+  margin: 24px 0 0; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #8794b8; font-size: 12.5px; line-height: 1.75;
+}
+.footer-note + .footer-note { margin-top: 8px; padding-top: 0; border-top: 0; }
+.site-footer a { color: #d9e1f9; }
+.site-footer a:hover { color: #fff; }
+
+/* Landing: hero */
+.hero {
+  position: relative; overflow: hidden; color: #fff; padding: 82px 0 94px;
+  background:
+    radial-gradient(840px 500px at 78% 8%, rgba(247, 206, 111, 0.18), transparent 62%),
+    radial-gradient(720px 560px at -4% 106%, rgba(77, 107, 255, 0.36), transparent 64%),
+    linear-gradient(135deg, #060c21 0%, #0a163a 56%, #17275f 100%);
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.68;
+  background-image:
+    radial-gradient(1.4px 1.4px at 16% 26%, rgba(255, 255, 255, 0.75) 50%, transparent 52%),
+    radial-gradient(1px 1px at 66% 14%, rgba(255, 255, 255, 0.6) 50%, transparent 52%),
+    radial-gradient(1.6px 1.6px at 38% 78%, rgba(255, 255, 255, 0.5) 50%, transparent 52%),
+    radial-gradient(1px 1px at 92% 48%, rgba(255, 255, 255, 0.55) 50%, transparent 52%);
+  background-size: 290px 250px, 340px 290px, 420px 370px, 320px 310px;
+}
+.hero .wrap { position: relative; z-index: 1; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(300px, 0.88fr); align-items: center; gap: 50px; }
+.eyebrow.gold { color: #f4d78e; }
+.hero h1 {
+  margin: 0 0 22px; color: #fff; font-size: clamp(2.4rem, 5.6vw, 4.5rem); line-height: 1.08;
+  letter-spacing: -0.045em; font-weight: 820;
+}
+.hero h1 .en {
+  display: block; margin-top: 14px; color: #b9c5ec; font-size: 0.43em; line-height: 1.25;
+  font-weight: 600; letter-spacing: -0.015em;
+}
+.hero-sub { max-width: 58ch; margin: 0; color: #b9c5e8; font-size: clamp(15px, 1.5vw, 17px); line-height: 1.85; }
+.hero-sub + .hero-sub { margin-top: 6px; color: #94a3cc; font-size: 14px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 21px;
+  border: 1px solid transparent; border-radius: 999px; font-size: 14px; font-weight: 750; line-height: 1;
+  text-decoration: none; transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { color: #18203d; background: #f2d07f; box-shadow: 0 12px 32px rgba(242, 208, 127, 0.22); }
+.btn-primary:hover { color: #18203d; background: #ffe19d; }
+.btn-ghost { color: #edf1ff; background: rgba(255, 255, 255, 0.045); border-color: rgba(255, 255, 255, 0.22); }
+.btn-ghost:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
+.hero-art { min-width: 0; }
+.hero-moon { width: 100%; max-width: 470px; height: auto; margin-left: auto; filter: drop-shadow(0 28px 46px rgba(0, 0, 0, 0.28)); animation: moon-drift 9s ease-in-out infinite alternate; }
+@keyframes moon-drift { from { transform: translateY(0); } to { transform: translateY(-7px); } }
+
+/* Landing: sections and cards */
+.section { padding-top: 64px; }
+.section-head { max-width: 700px; margin-bottom: 28px; }
+.section-kicker { margin: 0 0 10px; color: var(--accent-ink); font-size: 11.5px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; }
+.section-head h2 { margin: 0 0 10px; color: var(--ink); font-size: clamp(1.75rem, 3.2vw, 2.45rem); line-height: 1.2; letter-spacing: -0.035em; font-weight: 800; }
+.section-head h2 .en { display: block; margin-top: 6px; color: var(--muted); font-size: 0.55em; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
+.section-head p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.8; }
+.link-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.link-card {
+  display: flex; flex-direction: column; min-height: 100%; padding: 26px;
+  color: var(--body); text-decoration: none; background: #fff; border: 1px solid var(--line); border-radius: 22px;
+  box-shadow: 0 8px 28px rgba(17, 30, 72, 0.045);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.link-card:hover { color: var(--body); border-color: #cfd9f3; box-shadow: 0 18px 42px rgba(17, 30, 72, 0.1); transform: translateY(-3px); }
+.card-icon { display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 18px; color: var(--accent); background: var(--accent-soft); border-radius: 14px; }
+.card-icon svg { width: 23px; height: 23px; }
+.link-card h3 { margin: 0; color: var(--ink); font-size: 1.24rem; line-height: 1.3; letter-spacing: -0.02em; font-weight: 800; }
+.link-card h3 .card-en { display: block; margin-top: 4px; color: var(--muted); font-size: 0.6em; font-weight: 600; letter-spacing: 0; }
+.link-card p { margin: 12px 0 20px; color: var(--muted); font-size: 14.5px; line-height: 1.75; }
+.card-cta { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; color: var(--accent-ink); font-size: 13.5px; font-weight: 750; }
+.card-cta span { transition: transform 0.18s ease; }
+.link-card:hover .card-cta span { transform: translateX(3px); }
+.fact-band {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0;
+  margin-top: 10px; padding: 8px 30px; color: #cfd8f3; border-radius: 26px;
+  background:
+    radial-gradient(520px 260px at 100% 0%, rgba(241, 205, 114, 0.12), transparent 70%),
+    linear-gradient(135deg, #080e25, #111e4a);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+.fact { padding: 26px 0; }
+.fact + .fact { padding-left: 26px; border-left: 1px solid rgba(255, 255, 255, 0.12); }
+.fact-kicker { margin: 0 0 7px; color: var(--gold); font-size: 10.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
+.fact h3 { margin: 0 0 4px; color: #fff; font-size: 1.06rem; line-height: 1.4; font-weight: 750; }
+.fact h3 .en { display: block; color: #90a0c8; font-size: 0.6em; font-weight: 600; letter-spacing: 0.01em; }
+.fact p { margin: 10px 0 0; color: #aebae0; font-size: 13.5px; line-height: 1.75; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-art { display: none; }
+  .hero { padding: 64px 0 76px; }
+  .link-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fact-band { grid-template-columns: 1fr; padding: 8px 26px; }
+  .fact + .fact { padding-left: 0; border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+}
+@media (max-width: 760px) {
+  .site-header .wrap { flex-wrap: nowrap; gap: 8px; min-height: 62px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 33px; height: 33px; border-radius: 10px; }
+  .brand-text small { display: none; }
+  .brand-text strong { font-size: 17px; }
+  .site-nav { flex: 1; justify-content: flex-end; overflow-x: auto; scrollbar-width: none; }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { padding: 7px 10px; font-size: 13px; }
+  .site-nav a small { display: none; }
+  .wrap { width: min(var(--max), calc(100% - 32px)); }
+  .page-hero { padding: 46px 0 86px; }
+  .page-hero h1 { font-size: clamp(2rem, 10vw, 2.9rem); }
+  .hero { padding: 52px 0 64px; }
+  .hero h1 { font-size: clamp(2.25rem, 11.5vw, 3.4rem); }
+  .hero-sub { font-size: 15px; }
+  .section { padding-top: 48px; }
+  .link-grid { grid-template-columns: 1fr; }
+  .link-card { padding: 22px; }
+  .doc-card { margin-top: -56px; border-radius: 22px; padding-top: 28px; }
+  .lang-section + .lang-section { margin-top: 42px; padding-top: 36px; }
+  .doc-body h3 { margin-top: 1.9rem; }
+  .footer-top { flex-direction: column; gap: 18px; }
+  .site-footer { margin-top: 56px; padding-top: 36px; }
+}
+@media (max-width: 380px) {
+  .site-nav a { padding-left: 8px; padding-right: 8px; }
+  .brand-text strong { font-size: 16px; }
+  .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+@media print {
+  body, body.doc-page, body.landing { background: #fff !important; color: #111; }
+  .site-header, .site-footer, .lang-switch, .skip-link, .hero-art { display: none !important; }
+  .page-hero, .hero { padding: 18px 0 24px !important; color: #111 !important; background: #fff !important; }
+  .page-hero::before, .page-hero::after, .hero::before { display: none !important; }
+  .page-hero h1, .page-hero h1 .en, .hero h1, .hero h1 .en, .hero-meta, .eyebrow { color: #111 !important; }
+  .doc-card { margin-top: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+  .doc-body a { color: #111; }
+  .lang-section + .lang-section { page-break-before: always; }
+}
+
+/* Contextual English lines inside bilingual cards and notes */
+.bi-en { display: block; margin-top: 4px; color: inherit; opacity: 0.82; }
+.section-head .bi-en { margin-top: 5px; }
+.link-card .bi-en { margin-top: 4px; }
+.fact .bi-en { margin-top: 3px; color: #91a0c8; opacity: 1; }
+
+</style>
+</head>
+<body class="doc-page">
+<a class="skip-link" href="#main">跳到主要内容 / Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="pay4sleep — 首页 / Home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0b1330"/><path d="M27.5 28.4A10.8 10.8 0 0 1 14 14.1a11.7 11.7 0 1 0 13.5 14.3Z" fill="#f1cd72"/></svg>
+      <span class="brand-text"><strong>pay4sleep</strong><small>Legal Center</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航 / Primary navigation">
+      <a href="index.html">首页<small>Home</small></a><a href="privacy.html">隐私<small>Privacy</small></a><a href="terms.html" aria-current="page">条款<small>Terms</small></a><a href="support.html">支持<small>Support</small></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">pay4sleep · Legal Center</p>
+      <h1>使用条款与订阅条款<span class="en" lang="en">Terms of Use and Subscription Terms</span></h1>
+      <p class="hero-meta">生效日期 / Effective date: 2026-12-21 · 运营者 / Operator: pay4sleep</p>
+      <nav class="lang-switch" aria-label="页面语言 / Page language">
+        <a href="#zh" lang="zh-CN">中文</a>
+        <a href="#en" lang="en">English</a>
+      </nav>
+    </div>
+  </section>
+  <div class="wrap">
+    <article class="doc-card doc-body">
+<div class="lang-section" id="zh" lang="zh-CN">
+
+<h2 id="中文">中文</h2>
+<p>欢迎使用 pay4sleep。本使用条款与订阅条款（“本条款”）是你与 pay4sleep 品牌运营者（“我们”）之间关于下载、安装、访问或使用 pay4sleep iOS App（“App”）、本法律信息网站（“网站”）以及 App 内订阅、充值和 credit 功能的协议。</p>
+<p>请在使用前仔细阅读本条款，特别是关于自动续订、取消、退款、credit 规则、免责与责任限制的内容。下载、安装、使用 App，或购买订阅、充值，即表示你已阅读、理解并同意本条款和我们的<a href="privacy.html">《隐私政策》</a>。如果你不同意，请不要使用 App，也不要购买任何付费项目。</p>
+<h3 id="1-apple-标准-eula-与-apple-的关系">1. Apple 标准 EULA 与 Apple 的关系</h3>
+<p>你对 App 的使用同时受 Apple 标准最终用户许可协议（Apple Standard EULA）约束，该协议通过引用纳入本条款：<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"><span>https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</span></a>。如果本条款与 Apple 标准 EULA 或适用于 App Store 的 Apple 条款发生冲突，就该冲突部分以 Apple 的要求为准。</p>
+<p>Apple 不是本 App 的提供者。除 Apple 标准 EULA 和适用法律另有规定外，Apple 不承担本 App 的维护、支持或保修义务。Apple 及其子公司是 Apple 标准 EULA 项下的第三方受益人，并有权执行该协议。</p>
+<h3 id="2-资格与使用条件">2. 资格与使用条件</h3>
+<p>你确认你具有与你所在地区法律相适应的能力来订立和履行本条款。未成年人或依法需要监护人同意的人，应在父母或监护人同意和指导下使用 App；订阅、充值及其取消应由 Apple 账户持有人按 Apple 规则操作。</p>
+<p>你只能遵守适用法律、Apple App Store 条款和本条款使用 App。你不得利用 App 侵犯他人的权利，也不得未经合法授权限制他人的设备或通信。</p>
+<h3 id="3-app-的功能与局限">3. App 的功能与局限</h3>
+<p>App 使用 Apple 的屏幕使用时间（Screen Time）/ Family Controls 能力，让你设置在睡眠时段锁住白名单以外的 App 和网站，并可通过白名单放行部分 App。你需要自行设定时段、授予屏幕使用时间权限，并通过系统 App 选择器选择要放行的 App。</p>
+<p>锁机依赖于 iOS、系统授权、设备状态和 Apple 服务的正常工作。你或他人可以在系统设置中撤销屏幕使用时间权限、移除 App，或使用系统提供的其他方式解除限制。我们无法保证锁机不会被绕过，也不能保证它会在每一次的准确时间生效或解除。请勿将 App 用于紧急通信、人身安全或其他需要绝对可靠性的用途；紧急情况请使用 iPhone 的系统电话或紧急呼叫功能。</p>
+<p>App 不是医疗器械，也不提供医疗建议、诊断或治疗。它只帮助你在设定的时段减少某些 App 和网站的使用，不以治疗、治愈或预防失眠或其他疾病为目的。如果你有睡眠或健康问题，请咨询合格的医疗专业人员。</p>
+<h3 id="4-许可与可接受使用">4. 许可与可接受使用</h3>
+<p>在你遵守本条款的前提下，我们授予你一项有限的、个人的、非排他、不可转让、不可再许可、可撤销的许可，允许你在你拥有或合法控制的 Apple 设备上，按 Apple 使用规则使用 App。App 及其内容的所有权和知识产权仍归我们或相应权利人所有。</p>
+<p>你不得：复制、修改、翻译、出租、出售、分发、反向工程、反汇编或试图提取 App 的源代码，但适用法律明确允许的除外；删除或改变 App 中的权利声明；绕过、干扰或破坏 App 的锁机、结算、计费、credit 计算、StoreKit 交易、系统权限或其他安全机制；通过自动化、伪造事件、篡改设备时间或交易、利用漏洞或其他不当方式获取 credit、触发交易、规避费用或获取未授权的利益；未经授权转售、出租、出借 App 或 credit；利用 App 从事违法活动或干扰他人的设备、网络或权利。恢复购买仅用于恢复你在 Apple 处的有效购买，不得用于重复获取本不应获得的 credit。</p>
+<p>在不违反适用法律的情况下，我们可采取合理措施处理违反本条款的行为，包括发布修复更新，或在必要时限制相关功能。</p>
+<h3 id="5-账户登录本地数据与备份">5. 账户、登录、本地数据与备份</h3>
+<p>登录是可选的。使用 App 不要求必须登录；你可以使用 Sign in with Apple，也可以选择“先不登录，用本机账号继续”。如果使用 Sign in with Apple，App 仅在本机保存 Apple 返回的用户标识，不请求姓名和邮箱；如果选择本机账号，App 不保存 Apple 用户标识。详情见<a href="privacy.html">《隐私政策》</a>。</p>
+<p>App 的计划、余额、流水、每晚记录和设置保存在你的设备本地。目前 App 没有开发者运营的账户服务器，我们不保存或访问你的这些数据，也无法为你远程恢复。开启 iCloud 钥匙串时，App 会把一份备份写入 iCloud 钥匙串，由 Apple 按其机制同步；详情见<a href="privacy.html">《隐私政策》</a>。</p>
+<p><strong>删除账号并清除本机数据。</strong> App 在设置中提供“删除账号并清除本机数据”功能。使用该功能会删除本机 Application Support 中的账号存档（包括计划与设置、credit 余额与流水、每晚记录、昵称、Sign in with Apple 用户标识（如有）以及本机保存的交易/订阅状态）、App Group 中与锁机有关的共享数据、本机事件/诊断日志和待处理的本地提醒，并删除 App 写入本机钥匙串的账号备份以及该备份在 iCloud 钥匙串中的副本。删除后，上述数据无法恢复，未使用的 credit 随之失效且不能提现、转让、兑换或恢复，你需要重新设置计划。</p>
+<p><strong>删除账号不会取消订阅。</strong> “删除账号并清除本机数据”不会取消你的 Apple App Store 订阅，也不会改变 Apple 保存的购买、账单或退款记录。订阅仍会按 Apple 的规则续费，直到你在 App Store 的订阅管理中另行取消；删除后你仍可通过 App Store 管理订阅。仅删除 App 也可能不会清除钥匙串备份，具体见<a href="privacy.html">《隐私政策》</a>第 11 条。</p>
+<p>删除 App 或退出登录不会取消你的 Apple 订阅。根据 App 内的计划规则，删除 App 或退出登录期间，相关夜晚可能被按未达标处理并产生扣减；重新安装或重新登录时，App 可能从本机或 iCloud 钥匙串的备份中恢复计划、余额和记录。此类恢复取决于系统、设置和 Apple 服务，我们无法保证一定能恢复。</p>
+<p>你应自行保护设备、Apple 账户和相关备份。因设备丢失、系统重置、卸载、未开启 iCloud 钥匙串、Apple 服务不可用或其他非我们可控的原因导致的数据丢失，我们无法恢复。</p>
+<h3 id="6-自动续订订阅">6. 自动续订订阅</h3>
+<p>以下内容说明 pay4sleep 订阅的自动续订、价格和取消方式。订阅和续订价格以 App Store 在你购买或续订时显示为准。</p>
+<ul>
+<li><strong>订阅产品：</strong> pay4sleep Monthly（pay4sleep 月度计划）。</li>
+<li><strong>价格与周期：</strong> US$30.00 / 月，订阅周期为 1 个月。你所在地区的 App Store 可能以本币显示价格；实际扣款金额、货币和税费以 App Store 在你购买或续订时显示的内容为准。</li>
+<li><strong>自动续订：</strong> 这是自动续期订阅。确认购买后，Apple 会从你的 Apple 账户扣款。除非你在当前订阅期结束前至少 24 小时关闭自动续订，否则订阅将自动续期，Apple 会在当前订阅期结束前 24 小时内尝试扣取下一期费用。</li>
+<li><strong>取消方式：</strong> 你可以随时在 App Store 的订阅设置中管理或取消订阅。取消后，除 Apple 另有规定外，你在当前已付费的订阅期内仍可使用订阅权益，订阅在当期结束后不再续期；已支付的订阅费不会因未使用期间自动退还。</li>
+<li><strong>在 App Store 管理：</strong> 你可以在 iPhone 的“设置”中打开你的 Apple 账户并进入“订阅”，或在 App Store 的账户页面进入“订阅”，选择 pay4sleep 进行管理或取消。App 的订阅页面也提供“管理订阅”的入口或说明。具体菜单名称以你的 iOS 版本为准。</li>
+<li><strong>删除 App 不会取消订阅：</strong> 删除 App、退出登录或不再使用 App 不会取消 Apple 订阅；你必须通过 App Store 取消，否则订阅可能继续自动续费。</li>
+<li><strong>每期 credit：</strong> 首次订阅成功及每次续费成功，各发放 30 credit；同一笔交易只发放一次。credit 会在 Apple 确认交易且 App 完成本地同步后到账；如果设备离线、App 未打开或同步延迟，到账时间可能相应延后。</li>
+<li><strong>恢复购买：</strong> App 内提供“恢复购买”功能，用于恢复你的 Apple 订阅。恢复结果以 Apple 的交易记录和 App 的本地同步为准。</li>
+<li><strong>订阅状态的确定：</strong> 订阅是否有效、是否自动续费以及何时到期，取决于 App Store 的交易信息和 App 的本地同步结果。由于没有开发者服务器，App 可能无法立即反映最新状态；你可以在网络可用时重新打开 App 或使用“恢复购买”。</li>
+<li><strong>到期或取消后的影响：</strong> 订阅到期或取消后，按 App 内规则，锁机和结算可能停止；你的余额、流水和记录会保留，但退款导致的扣回和计划冻结按第 9 条处理。</li>
+</ul>
+<p>订阅费用、续费、取消和退款由 Apple 处理，并受 Apple 的条款约束。我们无法直接访问你的 Apple 账户，也无法直接取消你的订阅或批准退款。</p>
+<h3 id="7-消耗型充值">7. 消耗型充值</h3>
+<ul>
+<li><strong>档位与价格：</strong> App 内提供 30、60、90、120、360 credit 的消耗型充值档位，1 credit = US$1。实际价格、货币和税费以 App Store 在你购买时显示的内容为准。</li>
+<li><strong>一次性购买：</strong> 充值属于消耗型 App 内购买，不会自动续订。你可以按 App 内提供的档位重复购买。</li>
+<li><strong>到账时间：</strong> StoreKit 确认交易成功后，相应 credit 即时到账。如果设备离线或 App 尚未同步，credit 可能在你重新打开 App 或恢复网络后显示。</li>
+<li><strong>恢复购买：</strong> “恢复购买”用于恢复你的 Apple 订阅；消耗型充值的到账以 StoreKit 的交易确认为准。</li>
+<li><strong>性质：</strong> 充值 credit 与订阅发放的 credit 一样，只是 App 内的计划余额，不构成存款、储值账户或金融工具；credit 不可提现、转让或兑换，也不能用于支付订阅费或再次充值。具体使用规则见第 8 条。</li>
+</ul>
+<h3 id="8-credit-规则">8. credit 规则</h3>
+<ul>
+<li><strong>credit 的性质：</strong> credit 是 pay4sleep 应用内的虚拟单位，用于表示计划余额并计算计划内的奖励与扣减。1 credit 的充值参考价为 US$1，但 credit 不是法定货币、存款、证券、储值账户或金融工具，不具备现金价值。除法律或 Apple 依其退款政策另有规定外，credit 只能在本 App 内按规则使用，不能提现、转让、赠与、兑换现金或 App 外物品，也不能用于支付 Apple 订阅费、App Store 购买或再次充值。</li>
+<li><strong>发放：</strong> 首次订阅成功和每次续费成功各发放 30 credit，同一笔交易只发放一次；守住一晚发放 0.25 credit；连续守住第 5、15、30 晚，分别额外奖励 5、15、30 credit。连续中断后重新计算，再次达到里程碑时按 App 规则再次计入。</li>
+<li><strong>未达标扣减：</strong> 没守住一晚从 15 credit 起扣，你可以在 App 内调高。具体可选档位和生效时间以 App 内显示为准。</li>
+<li><strong>修改睡眠时间：</strong> 新建计划后，修改就寝时间或起床时间中的任一时间，每次扣 5 credit；仅修改白名单或扣减档位不收取时间修改费。</li>
+<li><strong>白名单额外 App：</strong> 超出 App 内免费范围而额外放行的 App 按数量收费。当前档位为：1–5 个每个 1 credit，6–9 个每个 2 credit，10 个及以上每个 5 credit；升档时，已添加的 App 按新单价补差。移除不退款；在已付费的数量内更换或重新添加 App 不重复收费。实际应付金额以 App 在保存前显示的内容为准。</li>
+<li><strong>余额不足：</strong> 对未达标、修改睡眠时间、白名单等计划内扣减，余额不足时最多扣到 0，不产生欠账；余额为 0 时计划停止。保存修改时如余额不足，App 可能无法保存该修改，具体以 App 内显示为准。</li>
+<li><strong>紧急解锁：</strong> 当你在锁机界面确认紧急解锁时，当晚立即按未达标处理，按当晚适用金额扣减 credit、连续记录清零，且不能撤回。你应在确认前查看金额和后果。</li>
+<li><strong>计划恢复：</strong> 计划因余额为 0 而停止后，按 App 内规则，充值到账或订阅续费发放 credit 可能使计划恢复；是否恢复及生效时间以 App 内显示为准。</li>
+<li><strong>结算与记录：</strong> App 与系统扩展在本机记录锁机、解锁与计划事件，并按本机规则进行结算。在适用法律允许的范围内，结算结果以 App 内的记录为准。如 App 提供申诉或更正入口，按当时的 App 内规则处理；你也可以通过支持渠道反馈，但我们无法访问或远程修改你的本机数据。</li>
+<li><strong>不可退回性：</strong> 除 App 规则、适用法律或 Apple 的退款决定另有要求外，已经发生的 credit 扣减不予退回。充值 credit 的退款按第 9 条处理。</li>
+</ul>
+<h3 id="9-退款取消与交易撤销">9. 退款、取消与交易撤销</h3>
+<p>所有支付、订阅取消、退款和交易撤销均由 Apple 处理，并受 Apple 的条款和政策约束。我们无法直接批准、拒绝或加速退款；如需申请退款，请通过 Apple 的退款渠道（例如 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>）或 Apple 支持提交请求。</p>
+<ul>
+<li><strong>取消订阅：</strong> 取消订阅的方式和后果见第 6 条。取消本身不当然产生退款；Apple 可能依其政策或适用法律批准退款。</li>
+<li><strong>订阅退款：</strong> 如果 Apple 批准订阅退款并完成退款，App 会按规则扣回相关订阅期已发放的 30 credit，并冻结相关计划。余额和计划状态以 App 内的记录为准。</li>
+<li><strong>消耗型充值退款：</strong> 充值是否退款由 Apple 依其政策或适用法律决定和处理，我们无法直接批准或拒绝。相关结果及 App 内 credit 的调整以 App 内当前规则和记录为准。</li>
+<li><strong>退款对已使用部分的影响：</strong> 已消耗的 credit 不会因退款而折算为现金，也不会获得额外补偿；但 Apple 的退款决定或适用法律另有要求的除外。</li>
+<li><strong>交易撤销和拒付：</strong> 如果交易被撤销、拒付或 Apple 通知 App 相关交易已退款，App 可按本条规定扣回相应 credit 并冻结计划。</li>
+</ul>
+<h3 id="10-服务可用性更新与变更">10. 服务可用性、更新与变更</h3>
+<p>我们可能不时发布更新、修复漏洞，或调整功能、credit 规则、收费档位和本条款。新的规则或价格会在 App 或本网站公布后按适用法律和 Apple 规则适用；对已经生效的订阅，价格变更按 Apple 的规则处理。</p>
+<p>App 的功能可能因 iOS 版本、系统设置、Apple 服务、设备状态、网络或其他我们无法控制的因素而中断或受限。我们不保证 App 或网站始终可用、不中断或无错误，也不保证具体睡眠效果。你应自行备份重要数据，并遵守 Apple 的设备和系统使用规则。</p>
+<h3 id="11-免责声明与责任限制">11. 免责声明与责任限制</h3>
+<p>在适用法律允许的最大范围内，App 和网站按“现状”和“可用”状态提供。我们不作任何明示或默示的保证，包括但不限于关于适销性、特定用途适用性、不侵犯权利、准确性、不中断运行、无错误、锁机不可绕过、数据不丢失，或使用 App 会带来特定睡眠或健康结果的保证。</p>
+<p>App 不是医疗器械，也不提供医疗建议；本条不改变第 3 条关于 App 性质的说明。</p>
+<p>在适用法律允许的最大范围内，我们不对任何间接、附带、特殊、后果性或惩罚性损害，或利润、商誉、数据、机会的损失承担责任。对于直接损失，我们的累计责任以你在索赔发生前 12 个月内为使用 App 向 Apple 实际支付的金额为上限（如有）。</p>
+<p>如果适用法律允许，Apple 不对本 App 的维护、支持、保修或与本 App 相关的索赔承担责任，但 Apple 标准 EULA 另有规定或法律强制要求的除外。本条款不排除或限制根据适用法律不能排除或限制的责任，包括由于我们的故意或重大过失、人身伤害或适用强制性消费者保护法律产生的权利。在适用法律不允许某些免责或限制的范围内，该等条款不适用于你，其余条款继续有效。</p>
+<h3 id="12-终止">12. 终止</h3>
+<p>如果你违反本条款，我们可以在适用法律允许的范围内终止你使用 App 的许可。你可以随时停止使用 App 并删除它。终止许可或删除 App 不会自动取消你的 Apple 订阅，也不会自动删除钥匙串备份；订阅仍须按第 6 条通过 App Store 取消，退款按第 9 条处理。</p>
+<p>按其性质应当在终止后继续有效的条款，包括知识产权、许可限制、免责声明、责任限制、退款和 credit 的处理及一般条款，在终止后继续有效。</p>
+<h3 id="13-一般条款">13. 一般条款</h3>
+<ul>
+<li><strong>完整协议：</strong> 本条款与《隐私政策》构成你与我们之间关于 App 的完整协议；Apple 标准 EULA 和 Apple 的适用条款同时适用于你对 App 的使用。</li>
+<li><strong>条款变更：</strong> 我们可能更新本条款。更新后的条款会在本网站或 App 内公布并标注生效日期；对重大变化，我们会在合理可行时通过 App 或网站提示。在适用法律允许的范围内，你在更新生效后继续使用 App 即表示接受更新后的条款。如果你不同意，应停止使用 App 并通过 App Store 取消订阅。</li>
+<li><strong>可分割性：</strong> 如果本条款的任何内容被认定无效或不可执行，其余条款继续有效，无效部分应在法律允许的范围内以最接近原意的条款替代。</li>
+<li><strong>不放弃：</strong> 我们未行使或延迟行使任何权利，不构成对该权利的放弃。</li>
+<li><strong>转让：</strong> 未经我们事先书面同意，你不得转让本条款项下的权利或义务；我们可以在不实质减损你权益的前提下，将本条款转让给关联方或业务继受方。</li>
+<li><strong>适用强制性权利：</strong> 本条款不排除或限制你依据居住地强制性消费者保护法律享有的权利。标题仅为方便阅读，不影响解释。</li>
+<li><strong>语言：</strong> 本条款以中文和英文发布；两种文本如有不一致，以中文文本为准，但适用法律另有要求的除外。</li>
+</ul>
+<h3 id="14-联系我们">14. 联系我们</h3>
+<p>运营者：pay4sleep</p>
+<p>联系渠道：GitHub Issues（<a href="https://github.com/Alert-Wang/pay4sleep-legal/issues">https://github.com/Alert-Wang/pay4sleep-legal/issues</a></p>
+<p>请避免在公开 Issue 中发布 Apple ID、订单号、设备标识或其他敏感信息。我们无法通过 GitHub Issues 处理付款、取消订阅或退款请求；这些事项请直接通过 Apple App Store 或 Apple 支持处理。关于本条款、隐私或使用问题，可以在我们的<a href="support.html">支持页面</a>查看常见问题和联系说明。</p>
+</div>
+
+<div class="lang-section" id="en" lang="en">
+
+<h2 id="english">English</h2>
+<p>Welcome to pay4sleep. These Terms of Use and Subscription Terms (these "Terms") are an agreement between you and the operator of the pay4sleep brand ("we", "us" or "our") concerning your download, installation, access to or use of the pay4sleep iOS App (the "App"), this legal information website (the "Website"), and the App's subscription, top-up and credit features.</p>
+<p>Please read these Terms carefully before use, especially the provisions on auto-renewal, cancellation, refunds, credit rules, disclaimers and limitation of liability. By downloading, installing or using the App, or by purchasing a subscription or top-up, you acknowledge that you have read, understood and agree to these Terms and our <a href="privacy.html">Privacy Policy</a>. If you do not agree, please do not use the App and do not buy any paid item.</p>
+<h3 id="1-apples-standard-eula-and-relationship-with-apple">1. Apple's Standard EULA and Relationship with Apple</h3>
+<p>Your use of the App is also governed by Apple's Standard End User License Agreement (the "Apple Standard EULA"), which is incorporated into these Terms by reference: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"><span>https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</span></a>. If these Terms conflict with the Apple Standard EULA or Apple's terms applicable to the App Store, Apple's requirements control with respect to that conflict.</p>
+<p>Apple is not the provider of the App. Except as provided in the Apple Standard EULA or applicable law, Apple has no obligation to provide maintenance, support or warranty services for the App. Apple and its subsidiaries are third-party beneficiaries of the Apple Standard EULA and have the right to enforce it.</p>
+<h3 id="2-eligibility-and-conditions-of-use">2. Eligibility and Conditions of Use</h3>
+<p>You confirm that you have the legal capacity required in your jurisdiction to enter into and perform these Terms. Minors or persons who require guardian consent under applicable law should use the App with the consent and guidance of a parent or guardian. Subscriptions, top-ups and cancellations must be handled by the Apple Account holder under Apple's rules.</p>
+<p>You may use the App only in compliance with applicable law, Apple's App Store terms and these Terms. You must not use the App to infringe the rights of others or to restrict another person's device or communications without lawful authority.</p>
+<h3 id="3-what-the-app-does-and-its-limitations">3. What the App Does and Its Limitations</h3>
+<p>The App uses Apple's Screen Time/Family Controls capabilities to let you lock apps and websites outside your allow list during the sleep hours you set, while allowing selected apps through an allow list. You must set the hours yourself, grant Screen Time access and select the allowed apps through the system app picker.</p>
+<p>Locking depends on iOS, system authorizations, device state and Apple's services working properly. You or another person can revoke Screen Time access in system settings, remove the App or use other system-provided controls to remove restrictions. We cannot guarantee that locking will not be bypassed or that it will always start or release at the exact time. Do not rely on the App for emergency communications, personal safety or any other use requiring absolute reliability; in an emergency, use iPhone's phone or emergency call functions.</p>
+<p>The App is not a medical device and does not provide medical advice, diagnosis or treatment. It only helps you reduce access to certain apps and websites during the hours you set and is not intended to treat, cure or prevent insomnia or any other condition. If you have a sleep or health concern, consult a qualified healthcare professional.</p>
+<h3 id="4-license-and-acceptable-use">4. License and Acceptable Use</h3>
+<p>Subject to your compliance with these Terms, we grant you a limited, personal, non-exclusive, non-transferable, non-sublicensable and revocable license to use the App on Apple devices that you own or lawfully control, in accordance with Apple's usage rules. Ownership of and intellectual property rights in the App and its content remain with us or the respective rights holders.</p>
+<p>You must not: copy, modify, translate, rent, sell, distribute, reverse engineer, disassemble or attempt to extract the source code of the App, except where expressly permitted by applicable law; remove or alter proprietary notices; bypass, interfere with or disrupt the App's locking, settlement, billing, credit calculation, StoreKit transactions, system permissions or other security mechanisms; use automation, falsified events, manipulated device time or transactions, exploits or other improper means to obtain credit, trigger transactions, avoid charges or gain unauthorized benefits; resell, rent or lend the App or credit without authorization; or use the App for unlawful activities or to interfere with another person's devices, networks or rights. Restore Purchases may be used only to restore valid purchases you made through Apple and must not be used to obtain credit to which you are not entitled again.</p>
+<p>To the extent permitted by applicable law, we may take reasonable measures in response to breaches of these Terms, including releasing fixes or, where necessary, limiting relevant features.</p>
+<h3 id="5-account-sign-in-local-data-and-backups">5. Account, Sign-In, Local Data and Backups</h3>
+<p>Signing in is optional. You are not required to sign in to use the App. You can use Sign in with Apple or choose "Continue without signing in" to use a local account. If you use Sign in with Apple, the App stores only the user identifier returned by Apple on your device and does not request your name or email; if you choose a local account, the App does not store an Apple user identifier. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+<p>Your plan, balance, ledger, night records and settings are stored locally on your device. The App currently has no developer-operated account server; we do not store or access this data and cannot restore it remotely. When iCloud Keychain is enabled, the App writes a backup to iCloud Keychain, which Apple syncs under its own mechanisms; see the <a href="privacy.html">Privacy Policy</a> for details.</p>
+<p><strong>Delete account and local data.</strong> The App provides this feature in Settings. Using it deletes the account archive in local Application Support (including the plan and settings, credit balance and ledger, night records, nickname, Sign in with Apple user identifier (if any), and locally stored transaction/subscription status), shared App Group data used for locking, local event/diagnostic logs and pending local reminders, the account backup written to the local keychain, and the copy of that backup in iCloud Keychain. After deletion, this data cannot be recovered, unused credit is lost and cannot be withdrawn, transferred, exchanged or restored, and you will need to set up a plan again.</p>
+<p><strong>Deleting your account does not cancel your subscription.</strong> "Delete account and local data" does not cancel your Apple App Store subscription and does not change purchase, billing or refund records held by Apple. The subscription will continue to renew under Apple's rules until you cancel it separately in the App Store subscription settings; after deletion, you can still manage your subscription through the App Store. Deleting only the App may leave keychain backups in place; see Section 11 of the <a href="privacy.html">Privacy Policy</a>.</p>
+<p>Deleting the App or signing out does not cancel your Apple subscription. Under the App's plan rules, nights during a period in which you deleted the App or signed out may be treated as missed and may result in deductions; if you reinstall the App or sign back in, the App may restore your plan, balance and records from a local or iCloud Keychain backup. Such restoration depends on the system, your settings and Apple's services, and we cannot guarantee that it will always be possible.</p>
+<p>You are responsible for protecting your device, Apple Account and backups. We cannot restore data lost due to device loss, system reset, uninstallation, iCloud Keychain being disabled, unavailability of Apple's services or other causes outside our control.</p>
+<h3 id="6-auto-renewable-subscription">6. Auto-Renewable Subscription</h3>
+<p>The following describes the auto-renewal, price and cancellation terms for a pay4sleep subscription. Subscription and renewal prices are those shown by the App Store when you purchase or renew.</p>
+<ul>
+<li><strong>Subscription product:</strong> pay4sleep Monthly.</li>
+<li><strong>Price and term:</strong> US$30.00 per month, with a one-month subscription term. The App Store in your region may display the price in local currency; the actual charge, currency and taxes are those shown by the App Store when you purchase or renew.</li>
+<li><strong>Automatic renewal:</strong> This is an auto-renewable subscription. After you confirm your purchase, Apple charges your Apple Account. Unless you turn off auto-renewal at least 24 hours before the end of the current subscription period, the subscription renews automatically, and Apple attempts to charge the next period within 24 hours before the end of the current period.</li>
+<li><strong>How to cancel:</strong> You can manage or cancel the subscription at any time in the App Store subscription settings. Unless Apple provides otherwise, after cancellation you can still use your subscription benefits for the current paid period, and the subscription does not renew at the end of that period. Paid subscription fees are not automatically refunded for unused time.</li>
+<li><strong>Managing in the App Store:</strong> On iPhone, open Settings, tap your Apple Account and then Subscriptions, or open the App Store account page and go to Subscriptions; select pay4sleep to manage or cancel. The App's subscription page also provides a "Manage subscription" entry or instructions. Menu names may vary by iOS version.</li>
+<li><strong>Deleting the App does not cancel the subscription:</strong> Deleting the App, signing out or no longer using the App does not cancel your Apple subscription. You must cancel it through the App Store; otherwise the subscription may continue to renew automatically.</li>
+<li><strong>Credit per period:</strong> 30 credit is issued for the first successful subscription and for each successful renewal, once per transaction. Credit is added after Apple confirms the transaction and the App completes local synchronization; credit may appear later if the device is offline, the App has not been opened or synchronization is delayed.</li>
+<li><strong>Restore Purchases:</strong> The App offers Restore Purchases to restore your Apple subscription. The result depends on Apple's transaction records and the App's local synchronization.</li>
+<li><strong>Subscription status:</strong> Whether a subscription is active, whether it auto-renews and when it expires depend on App Store transaction information and the App's local synchronization. Because there is no developer server, the App may not reflect the latest status immediately; reopen the App when network is available or use Restore Purchases.</li>
+<li><strong>Effect of expiry or cancellation:</strong> After a subscription expires or is cancelled, locking and settlement may stop under the App's rules. Your balance, ledger and records will be retained, except that clawbacks and plan freezes resulting from refunds are handled under Section 9.</li>
+</ul>
+<p>Subscription fees, renewals, cancellations and refunds are handled by Apple and subject to Apple's terms. We cannot directly access your Apple Account, cancel your subscription or approve a refund.</p>
+<h3 id="7-consumable-top-ups">7. Consumable Top-Ups</h3>
+<ul>
+<li><strong>Packs and price:</strong> The App offers consumable top-up packs of 30, 60, 90, 120 and 360 credit, with 1 credit = US$1. The actual price, currency and taxes are those shown by the App Store at the time of purchase.</li>
+<li><strong>One-time purchases:</strong> Top-ups are consumable in-App purchases and do not renew automatically. You may purchase the packs offered in the App repeatedly.</li>
+<li><strong>Crediting:</strong> Credit is added once StoreKit confirms the transaction. If the device is offline or the App has not synchronized, credit may appear after you reopen the App or your connection is restored.</li>
+<li><strong>Restore Purchases:</strong> Restore Purchases is used to restore your Apple subscription; consumable top-ups are credited based on StoreKit's transaction confirmation.</li>
+<li><strong>Nature:</strong> Top-up credit, like credit issued with a subscription, is only a plan balance within the App and does not constitute a deposit, stored-value account or financial instrument. Credit cannot be withdrawn, transferred or exchanged, and cannot be used to pay for a subscription or a further top-up. See Section 8 for the rules governing its use.</li>
+</ul>
+<h3 id="8-credit-rules">8. Credit Rules</h3>
+<ul>
+<li><strong>Nature of credit:</strong> Credit is a virtual unit within pay4sleep used to represent your plan balance and to calculate rewards and deductions under the plan. The reference price for top-up credit is US$1 per credit, but credit is not legal tender, a deposit, a security, a stored-value account or a financial instrument and has no cash value. Except as required by law or Apple's refund policies, credit may be used only within the App under its rules and cannot be withdrawn, transferred, gifted, exchanged for cash or items outside the App, or used to pay Apple subscription fees, App Store purchases or further top-ups.</li>
+<li><strong>Issuance:</strong> 30 credit is issued for the first successful subscription and for each successful renewal, once per transaction; 0.25 credit is issued for each night kept; and an additional 5, 15 and 30 credit is awarded for 5, 15 and 30 consecutive nights kept, respectively. A break resets the running count, and milestones may be earned again under the App's rules when reached again.</li>
+<li><strong>Missed-night deductions:</strong> A missed night incurs a deduction starting at 15 credit, which you can increase in the App. Available amounts and when changes take effect are shown in the App.</li>
+<li><strong>Changing sleep hours:</strong> After a plan is created, changing either the bedtime or the wake-up time incurs a 5 credit charge each time. Changing only the allow list or the deduction amount does not incur a time-change fee.</li>
+<li><strong>Extra allowed apps:</strong> Apps allowed beyond the free scope indicated in the App are charged by count. The current tiers are 1 credit each for 1–5 apps, 2 credit each for 6–9 apps and 5 credit each for 10 or more apps; when you move up a tier, you pay the difference for apps already added at the new rate. Removing an app is not refunded; changing or re-adding an app within the number you have paid for does not incur an additional charge. The amount actually due is that shown in the App before you save.</li>
+<li><strong>Insufficient balance:</strong> For plan deductions such as missed nights, sleep-hour changes and allowed apps, if your balance is insufficient, deductions stop at 0 and no debt is created; when the balance reaches 0, the plan stops. If your balance is insufficient when saving a change, the App may not allow you to save it; the App's display controls.</li>
+<li><strong>Emergency unlock:</strong> When you confirm an emergency unlock on the lock screen, that night is immediately treated as missed, credit is deducted at the applicable amount for that night, and your streak resets. The action cannot be undone. Review the amount and consequences before confirming.</li>
+<li><strong>Plan restoration:</strong> If a plan stops because its balance reaches 0, a top-up or credit issued on subscription renewal may, under the App's rules, restore the plan. Whether and when it is restored is shown in the App.</li>
+<li><strong>Settlement and records:</strong> The App and its system extensions record locking, unlocking and plan events locally and settle them under local rules. To the extent permitted by applicable law, settlement results are based on the App's records. If the App provides an appeal or correction channel, it will be handled under the rules shown in the App at the time; you may also contact support, but we cannot access or remotely modify your local data.</li>
+<li><strong>No refund of deductions:</strong> Except as required by the App's rules, applicable law or Apple's refund determination, deductions already made are not refunded. Refunds of top-up credit are handled under Section 9.</li>
+</ul>
+<h3 id="9-refunds-cancellation-and-reversed-transactions">9. Refunds, Cancellation and Reversed Transactions</h3>
+<p>All payments, subscription cancellations, refunds and transaction reversals are handled by Apple and subject to Apple's terms and policies. We cannot directly approve, reject or expedite a refund. To request a refund, use Apple's refund channel (for example, <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>) or Apple Support.</p>
+<ul>
+<li><strong>Cancelling a subscription:</strong> The method and consequences of cancellation are described in Section 6. Cancellation does not by itself entitle you to a refund; Apple may grant a refund under its policies or applicable law.</li>
+<li><strong>Subscription refunds:</strong> If Apple approves and completes a subscription refund, the App will, under its rules, take back the 30 credit issued for the relevant subscription period and freeze the relevant plan. Your balance and plan status are those shown in the App.</li>
+<li><strong>Refunds of consumable top-ups:</strong> Whether a top-up is refunded is decided and handled by Apple under its policies or applicable law; we cannot approve or reject it directly. The outcome and any adjustment to in-App credit are governed by the App's current rules and records.</li>
+<li><strong>Used credit:</strong> Credit that has already been used will not be converted to cash or separately compensated because of a refund, except where Apple's refund determination or applicable law requires otherwise.</li>
+<li><strong>Reversals and chargebacks:</strong> If a transaction is reversed, charged back or Apple notifies the App that a transaction has been refunded, the App may take back the corresponding credit and freeze the plan under this Section.</li>
+</ul>
+<h3 id="10-service-availability-updates-and-changes">10. Service Availability, Updates and Changes</h3>
+<p>We may from time to time release updates, fix bugs, or change features, credit rules, pricing tiers and these Terms. New rules or prices apply after they are published in the App or on the Website, in accordance with applicable law and Apple's rules; price changes for active subscriptions are handled under Apple's rules.</p>
+<p>App functionality may be interrupted or limited by iOS versions, system settings, Apple's services, device state, network conditions or other factors beyond our control. We do not guarantee that the App or the Website will always be available, uninterrupted or error-free, or that using the App will produce any particular sleep outcome. You should back up important data yourself and comply with Apple's device and system usage rules.</p>
+<h3 id="11-disclaimers-and-limitation-of-liability">11. Disclaimers and Limitation of Liability</h3>
+<p>To the maximum extent permitted by applicable law, the App and the Website are provided "as is" and "as available". We make no express or implied warranties, including warranties of merchantability, fitness for a particular purpose, non-infringement, accuracy, uninterrupted operation, freedom from errors, that locking cannot be bypassed, that data will not be lost, or that use of the App will produce any particular sleep or health outcome.</p>
+<p>The App is not a medical device and does not provide medical advice; this Section does not change the description of the App in Section 3.</p>
+<p>To the maximum extent permitted by applicable law, we are not liable for any indirect, incidental, special, consequential or punitive damages, or for loss of profits, goodwill, data or opportunity. For direct losses, our aggregate liability is limited to the amount you actually paid to Apple for use of the App in the 12 months before the claim arose (if any).</p>
+<p>To the extent permitted by applicable law, Apple has no liability for the maintenance, support, warranty or claims relating to the App, except as provided in the Apple Standard EULA or required by law. Nothing in these Terms excludes or limits liability that cannot be excluded or limited under applicable law, including liability arising from our fraud or willful misconduct, personal injury, or rights under mandatory consumer protection law. Where applicable law does not permit a particular disclaimer or limitation, that provision will not apply to you and the remaining provisions will continue in effect.</p>
+<h3 id="12-termination">12. Termination</h3>
+<p>If you breach these Terms, we may, to the extent permitted by applicable law, terminate your license to use the App. You may stop using the App and delete it at any time. Termination of the license or deletion of the App does not automatically cancel your Apple subscription or delete keychain backups. You must still cancel the subscription through the App Store under Section 6, and refunds are handled under Section 9.</p>
+<p>Provisions that by their nature should survive termination, including intellectual property, license restrictions, disclaimers, limitations of liability, refund and credit provisions, and general terms, will survive.</p>
+<h3 id="13-general-terms">13. General Terms</h3>
+<ul>
+<li><strong>Entire agreement:</strong> These Terms and the Privacy Policy constitute the entire agreement between you and us regarding the App; the Apple Standard EULA and Apple's applicable terms also apply to your use of the App.</li>
+<li><strong>Changes to these Terms:</strong> We may update these Terms. Updated Terms will be posted on the Website or in the App with an effective date; for material changes, we will give notice through the App or the Website where reasonably practicable. To the extent permitted by applicable law, your continued use of the App after an update takes effect means you accept the updated Terms. If you do not agree, stop using the App and cancel your subscription through the App Store.</li>
+<li><strong>Severability:</strong> If any provision of these Terms is held invalid or unenforceable, the remaining provisions remain in effect, and the invalid provision will be replaced, to the extent permitted by law, by a provision closest to its original intent.</li>
+<li><strong>No waiver:</strong> Our failure or delay in exercising any right does not waive that right.</li>
+<li><strong>Assignment:</strong> You may not assign your rights or obligations under these Terms without our prior written consent. We may assign these Terms to an affiliate or a successor in connection with our business without materially diminishing your rights.</li>
+<li><strong>Mandatory rights:</strong> These Terms do not exclude or limit rights you have under mandatory consumer protection laws of your place of residence. Headings are for convenience only and do not affect interpretation.</li>
+<li><strong>Language:</strong> These Terms are issued in Chinese and English. If the two versions differ, the Chinese version prevails, except where applicable law requires otherwise.</li>
+</ul>
+<h3 id="14-contact-us">14. Contact Us</h3>
+<p>Operator: pay4sleep</p>
+<p>Contact channel: GitHub Issues (<a href="https://github.com/Alert-Wang/pay4sleep-legal/issues">https://github.com/Alert-Wang/pay4sleep-legal/issues</a>)</p>
+<p>Please avoid posting your Apple ID, order numbers, device identifiers or other sensitive information in public issues. We cannot process payments, subscription cancellations or refund requests through GitHub Issues; please handle those matters directly through Apple's App Store or Apple Support. For questions about these Terms, privacy or use of the App, see the <a href="support.html">Support page</a>.</p>
+</div>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="index.html" aria-label="pay4sleep — 首页 / Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0b1330"/><path d="M27.5 28.4A10.8 10.8 0 0 1 14 14.1a11.7 11.7 0 1 0 13.5 14.3Z" fill="#f1cd72"/></svg>
+        <span class="brand-text"><strong>pay4sleep</strong><small>Legal Center</small></span>
+      </a>
+      <nav class="footer-nav" aria-label="页脚导航 / Footer navigation">
+        <a href="index.html">首页 / Home</a><a href="privacy.html">隐私 / Privacy</a><a href="terms.html">条款 / Terms</a><a href="support.html">支持 / Support</a>
+      </nav>
+    </div>
+    <p class="footer-note">生效日期 / Effective date: 2026-12-21 · 运营者 / Operator: pay4sleep</p>
+    <p class="footer-note">本网站为 pay4sleep 的法律与隐私信息页面。使用 App 还须遵守 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准 EULA</a>。/ This site provides legal and privacy information for pay4sleep. Use of the App is also subject to <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard EULA</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

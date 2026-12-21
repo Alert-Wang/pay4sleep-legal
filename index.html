@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#070d24">
+<title>pay4sleep 法律与隐私中心 | Legal &amp; Privacy Center</title>
+<meta name="description" content="pay4sleep 法律与隐私中心：隐私政策、使用条款与订阅条款、支持与帮助（中英双语）。">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiMwYjEzMzAiLz48cGF0aCBkPSJNNDQgNDUuNUExOCAxOCAwIDAgMSAyMiAyMi41IDE5IDE5IDAgMSAwIDQ0IDQ1LjVaIiBmaWxsPSIjZjFjZDcyIi8+PC9zdmc+">
+<style>
+/* pay4sleep legal site — shared styles, fully self-contained */
+:root {
+  --bg: #f5f7fc;
+  --surface: #ffffff;
+  --ink: #111b35;
+  --body: #35415c;
+  --muted: #68738e;
+  --line: #e3e8f2;
+  --line-soft: #edf1f8;
+  --accent: #3355e6;
+  --accent-ink: #2641be;
+  --accent-soft: #eef2ff;
+  --gold: #f1cd72;
+  --navy: #070d24;
+  --navy-2: #101d4a;
+  --shadow: 0 24px 64px rgba(13, 29, 68, 0.09);
+  --max: 1080px;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  color: var(--body);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.78;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.doc-page { background: linear-gradient(180deg, #f7f9fe 0%, #f3f6fc 60%, #f5f7fc 100%); }
+body.landing { background: #f5f7fc; }
+::selection { background: #dfe6ff; color: #12214f; }
+img, svg { display: block; max-width: 100%; }
+a { color: var(--accent-ink); text-decoration-thickness: 0.08em; text-underline-offset: 0.18em; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 3px solid rgba(51, 85, 230, 0.45); outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+.skip-link {
+  position: absolute; left: -9999px; top: 0; z-index: 100;
+  background: #fff; color: var(--ink); padding: 10px 16px; border-radius: 0 0 12px 0;
+  text-decoration: none; font-weight: 700;
+}
+.skip-link:focus { left: 0; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom: 1px solid rgba(216, 223, 238, 0.8);
+  -webkit-backdrop-filter: saturate(160%) blur(16px);
+  backdrop-filter: saturate(160%) blur(16px);
+}
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  min-height: 68px;
+}
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; flex: 0 0 auto; }
+.brand:hover { color: var(--ink); }
+.brand-mark { width: 36px; height: 36px; border-radius: 11px; box-shadow: 0 5px 14px rgba(15, 32, 82, 0.18); flex: 0 0 auto; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.05; }
+.brand-text strong { font-size: 18px; letter-spacing: -0.025em; font-weight: 800; }
+.brand-text small { font-size: 9.5px; color: var(--muted); letter-spacing: 0.15em; text-transform: uppercase; margin-top: 4px; font-weight: 700; }
+.site-nav { display: flex; align-items: center; gap: 2px; min-width: 0; }
+.site-nav a {
+  display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap;
+  color: var(--body); font-size: 14px; font-weight: 650; text-decoration: none;
+  padding: 8px 12px; border-radius: 999px; transition: background 0.18s ease, color 0.18s ease;
+}
+.site-nav a small { font-size: 10px; color: var(--muted); font-weight: 600; letter-spacing: 0.02em; }
+.site-nav a:hover { background: #ecf0fb; color: var(--ink); }
+.site-nav a:hover small { color: var(--muted); }
+.site-nav a[aria-current="page"] { background: var(--ink); color: #fff; }
+.site-nav a[aria-current="page"] small { color: rgba(255, 255, 255, 0.66); }
+
+/* Shared page hero */
+.page-hero {
+  position: relative; overflow: hidden; color: #fff;
+  padding: 64px 0 100px;
+  background:
+    radial-gradient(760px 420px at 88% -14%, rgba(246, 205, 110, 0.25), transparent 64%),
+    radial-gradient(680px 500px at 6% 110%, rgba(74, 105, 255, 0.34), transparent 64%),
+    linear-gradient(135deg, #070d23 0%, #0b173c 56%, #14235a 100%);
+}
+.page-hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.62;
+  background-image:
+    radial-gradient(1.3px 1.3px at 18% 24%, rgba(255, 255, 255, 0.7) 50%, transparent 52%),
+    radial-gradient(1px 1px at 72% 18%, rgba(255, 255, 255, 0.55) 50%, transparent 52%),
+    radial-gradient(1.6px 1.6px at 44% 72%, rgba(255, 255, 255, 0.45) 50%, transparent 52%),
+    radial-gradient(1px 1px at 88% 60%, rgba(255, 255, 255, 0.55) 50%, transparent 52%);
+  background-size: 260px 230px, 320px 270px, 380px 330px, 290px 300px;
+}
+.page-hero::after {
+  content: ""; position: absolute; right: -160px; top: -210px; width: 560px; height: 560px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(246, 205, 110, 0.22) 0%, rgba(246, 205, 110, 0.07) 38%, transparent 68%);
+  pointer-events: none;
+}
+.page-hero .wrap { position: relative; z-index: 1; }
+.eyebrow {
+  margin: 0 0 16px; color: #aebcf0; font-size: 11.5px; font-weight: 750;
+  letter-spacing: 0.17em; text-transform: uppercase;
+}
+.page-hero h1 {
+  margin: 0; max-width: 860px; color: #fff;
+  font-size: clamp(2.15rem, 4.8vw, 3.5rem); line-height: 1.13; letter-spacing: -0.038em; font-weight: 800;
+}
+.page-hero h1 .en {
+  display: block; margin-top: 11px; color: #b9c5ec; font-size: 0.49em; line-height: 1.25;
+  font-weight: 600; letter-spacing: -0.015em;
+}
+.hero-meta { margin: 20px 0 0; color: #aab6db; font-size: 13.5px; line-height: 1.65; }
+.lang-switch {
+  display: inline-flex; align-items: center; gap: 2px; margin-top: 20px; padding: 4px;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.lang-switch a {
+  display: inline-block; padding: 7px 16px; border-radius: 999px; color: #e8edff; font-size: 13px;
+  line-height: 1.2; font-weight: 700; text-decoration: none; transition: background 0.18s ease;
+}
+.lang-switch a:hover { background: rgba(255, 255, 255, 0.13); color: #fff; }
+
+/* Document body */
+.doc-card {
+  position: relative; margin-top: -62px; padding: clamp(22px, 4vw, 46px) clamp(20px, 4.4vw, 52px) 48px;
+  background: var(--surface); border: 1px solid rgba(224, 230, 242, 0.9); border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+.doc-body { color: var(--body); }
+.lang-section { scroll-margin-top: 92px; }
+.lang-section + .lang-section { margin-top: 54px; padding-top: 46px; border-top: 1px solid var(--line); }
+.doc-body .lang-section > h2 {
+  display: flex; align-items: center; gap: 14px; margin: 4px 0 22px;
+  color: var(--accent-ink); font-size: 12px; line-height: 1.4; font-weight: 800;
+  letter-spacing: 0.16em; text-transform: uppercase;
+}
+.doc-body .lang-section > h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.doc-body h2, .doc-body h3, .doc-body h4 { color: var(--ink); scroll-margin-top: 88px; }
+.doc-body h3 {
+  margin: 2.35rem 0 0.8rem; font-size: clamp(1.14rem, 1.8vw, 1.33rem); line-height: 1.4;
+  letter-spacing: -0.017em; font-weight: 750;
+}
+.doc-body .lang-section > h2 + h3 { margin-top: 1.45rem; }
+.doc-body h4 { margin: 1.7rem 0 0.55rem; font-size: 1.02rem; line-height: 1.5; font-weight: 700; }
+.doc-body p { margin: 0.78rem 0; }
+.doc-body p:first-child { margin-top: 0; }
+.doc-body strong { color: var(--ink); font-weight: 700; }
+.doc-body ul, .doc-body ol { margin: 0.75rem 0 1.15rem; padding-left: 1.35rem; }
+.doc-body li { margin: 0.5rem 0; padding-left: 0.18rem; }
+.doc-body li::marker { color: var(--accent); font-weight: 700; }
+.doc-body li > ul, .doc-body li > ol { margin-top: 0.35rem; margin-bottom: 0.35rem; }
+.doc-body a { color: var(--accent-ink); font-weight: 550; overflow-wrap: anywhere; }
+.doc-body a:hover { color: var(--accent); }
+.doc-body blockquote {
+  margin: 0 0 1.8rem; padding: 18px 20px; color: #2a3658; font-size: 15px; line-height: 1.75;
+  background: linear-gradient(135deg, #eef3ff, #f8faff); border: 1px solid #dfe7ff; border-left: 4px solid var(--accent);
+  border-radius: 14px;
+}
+.doc-body blockquote p { margin: 0; }
+.doc-body blockquote strong { color: var(--ink); }
+.doc-body hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+.doc-body .note { color: var(--muted); font-size: 14px; }
+.doc-body code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+
+/* Footer */
+.site-footer { margin-top: 76px; padding: 44px 0 30px; color: #aeb9d9; background: #070d24; }
+.footer-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 26px; flex-wrap: wrap; }
+.footer-brand { color: #fff; text-decoration: none; }
+.footer-brand:hover { color: #fff; }
+.footer-brand strong { color: #fff; }
+.footer-brand small { color: #8190b5; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; padding-top: 6px; }
+.footer-nav a { color: #d7def5; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.footer-nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
+.footer-note {
+  margin: 24px 0 0; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #8794b8; font-size: 12.5px; line-height: 1.75;
+}
+.footer-note + .footer-note { margin-top: 8px; padding-top: 0; border-top: 0; }
+.site-footer a { color: #d9e1f9; }
+.site-footer a:hover { color: #fff; }
+
+/* Landing: hero */
+.hero {
+  position: relative; overflow: hidden; color: #fff; padding: 82px 0 94px;
+  background:
+    radial-gradient(840px 500px at 78% 8%, rgba(247, 206, 111, 0.18), transparent 62%),
+    radial-gradient(720px 560px at -4% 106%, rgba(77, 107, 255, 0.36), transparent 64%),
+    linear-gradient(135deg, #060c21 0%, #0a163a 56%, #17275f 100%);
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.68;
+  background-image:
+    radial-gradient(1.4px 1.4px at 16% 26%, rgba(255, 255, 255, 0.75) 50%, transparent 52%),
+    radial-gradient(1px 1px at 66% 14%, rgba(255, 255, 255, 0.6) 50%, transparent 52%),
+    radial-gradient(1.6px 1.6px at 38% 78%, rgba(255, 255, 255, 0.5) 50%, transparent 52%),
+    radial-gradient(1px 1px at 92% 48%, rgba(255, 255, 255, 0.55) 50%, transparent 52%);
+  background-size: 290px 250px, 340px 290px, 420px 370px, 320px 310px;
+}
+.hero .wrap { position: relative; z-index: 1; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(300px, 0.88fr); align-items: center; gap: 50px; }
+.eyebrow.gold { color: #f4d78e; }
+.hero h1 {
+  margin: 0 0 22px; color: #fff; font-size: clamp(2.4rem, 5.6vw, 4.5rem); line-height: 1.08;
+  letter-spacing: -0.045em; font-weight: 820;
+}
+.hero h1 .en {
+  display: block; margin-top: 14px; color: #b9c5ec; font-size: 0.43em; line-height: 1.25;
+  font-weight: 600; letter-spacing: -0.015em;
+}
+.hero-sub { max-width: 58ch; margin: 0; color: #b9c5e8; font-size: clamp(15px, 1.5vw, 17px); line-height: 1.85; }
+.hero-sub + .hero-sub { margin-top: 6px; color: #94a3cc; font-size: 14px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 21px;
+  border: 1px solid transparent; border-radius: 999px; font-size: 14px; font-weight: 750; line-height: 1;
+  text-decoration: none; transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { color: #18203d; background: #f2d07f; box-shadow: 0 12px 32px rgba(242, 208, 127, 0.22); }
+.btn-primary:hover { color: #18203d; background: #ffe19d; }
+.btn-ghost { color: #edf1ff; background: rgba(255, 255, 255, 0.045); border-color: rgba(255, 255, 255, 0.22); }
+.btn-ghost:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
+.hero-art { min-width: 0; }
+.hero-moon { width: 100%; max-width: 470px; height: auto; margin-left: auto; filter: drop-shadow(0 28px 46px rgba(0, 0, 0, 0.28)); animation: moon-drift 9s ease-in-out infinite alternate; }
+@keyframes moon-drift { from { transform: translateY(0); } to { transform: translateY(-7px); } }
+
+/* Landing: sections and cards */
+.section { padding-top: 64px; }
+.section-head { max-width: 700px; margin-bottom: 28px; }
+.section-kicker { margin: 0 0 10px; color: var(--accent-ink); font-size: 11.5px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; }
+.section-head h2 { margin: 0 0 10px; color: var(--ink); font-size: clamp(1.75rem, 3.2vw, 2.45rem); line-height: 1.2; letter-spacing: -0.035em; font-weight: 800; }
+.section-head h2 .en { display: block; margin-top: 6px; color: var(--muted); font-size: 0.55em; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
+.section-head p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.8; }
+.link-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.link-card {
+  display: flex; flex-direction: column; min-height: 100%; padding: 26px;
+  color: var(--body); text-decoration: none; background: #fff; border: 1px solid var(--line); border-radius: 22px;
+  box-shadow: 0 8px 28px rgba(17, 30, 72, 0.045);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.link-card:hover { color: var(--body); border-color: #cfd9f3; box-shadow: 0 18px 42px rgba(17, 30, 72, 0.1); transform: translateY(-3px); }
+.card-icon { display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 18px; color: var(--accent); background: var(--accent-soft); border-radius: 14px; }
+.card-icon svg { width: 23px; height: 23px; }
+.link-card h3 { margin: 0; color: var(--ink); font-size: 1.24rem; line-height: 1.3; letter-spacing: -0.02em; font-weight: 800; }
+.link-card h3 .card-en { display: block; margin-top: 4px; color: var(--muted); font-size: 0.6em; font-weight: 600; letter-spacing: 0; }
+.link-card p { margin: 12px 0 20px; color: var(--muted); font-size: 14.5px; line-height: 1.75; }
+.card-cta { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; color: var(--accent-ink); font-size: 13.5px; font-weight: 750; }
+.card-cta span { transition: transform 0.18s ease; }
+.link-card:hover .card-cta span { transform: translateX(3px); }
+.fact-band {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0;
+  margin-top: 10px; padding: 8px 30px; color: #cfd8f3; border-radius: 26px;
+  background:
+    radial-gradient(520px 260px at 100% 0%, rgba(241, 205, 114, 0.12), transparent 70%),
+    linear-gradient(135deg, #080e25, #111e4a);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+.fact { padding: 26px 0; }
+.fact + .fact { padding-left: 26px; border-left: 1px solid rgba(255, 255, 255, 0.12); }
+.fact-kicker { margin: 0 0 7px; color: var(--gold); font-size: 10.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
+.fact h3 { margin: 0 0 4px; color: #fff; font-size: 1.06rem; line-height: 1.4; font-weight: 750; }
+.fact h3 .en { display: block; color: #90a0c8; font-size: 0.6em; font-weight: 600; letter-spacing: 0.01em; }
+.fact p { margin: 10px 0 0; color: #aebae0; font-size: 13.5px; line-height: 1.75; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-art { display: none; }
+  .hero { padding: 64px 0 76px; }
+  .link-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fact-band { grid-template-columns: 1fr; padding: 8px 26px; }
+  .fact + .fact { padding-left: 0; border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+}
+@media (max-width: 760px) {
+  .site-header .wrap { flex-wrap: nowrap; gap: 8px; min-height: 62px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 33px; height: 33px; border-radius: 10px; }
+  .brand-text small { display: none; }
+  .brand-text strong { font-size: 17px; }
+  .site-nav { flex: 1; justify-content: flex-end; overflow-x: auto; scrollbar-width: none; }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { padding: 7px 10px; font-size: 13px; }
+  .site-nav a small { display: none; }
+  .wrap { width: min(var(--max), calc(100% - 32px)); }
+  .page-hero { padding: 46px 0 86px; }
+  .page-hero h1 { font-size: clamp(2rem, 10vw, 2.9rem); }
+  .hero { padding: 52px 0 64px; }
+  .hero h1 { font-size: clamp(2.25rem, 11.5vw, 3.4rem); }
+  .hero-sub { font-size: 15px; }
+  .section { padding-top: 48px; }
+  .link-grid { grid-template-columns: 1fr; }
+  .link-card { padding: 22px; }
+  .doc-card { margin-top: -56px; border-radius: 22px; padding-top: 28px; }
+  .lang-section + .lang-section { margin-top: 42px; padding-top: 36px; }
+  .doc-body h3 { margin-top: 1.9rem; }
+  .footer-top { flex-direction: column; gap: 18px; }
+  .site-footer { margin-top: 56px; padding-top: 36px; }
+}
+@media (max-width: 380px) {
+  .site-nav a { padding-left: 8px; padding-right: 8px; }
+  .brand-text strong { font-size: 16px; }
+  .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+@media print {
+  body, body.doc-page, body.landing { background: #fff !important; color: #111; }
+  .site-header, .site-footer, .lang-switch, .skip-link, .hero-art { display: none !important; }
+  .page-hero, .hero { padding: 18px 0 24px !important; color: #111 !important; background: #fff !important; }
+  .page-hero::before, .page-hero::after, .hero::before { display: none !important; }
+  .page-hero h1, .page-hero h1 .en, .hero h1, .hero h1 .en, .hero-meta, .eyebrow { color: #111 !important; }
+  .doc-card { margin-top: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+  .doc-body a { color: #111; }
+  .lang-section + .lang-section { page-break-before: always; }
+}
+
+/* Contextual English lines inside bilingual cards and notes */
+.bi-en { display: block; margin-top: 4px; color: inherit; opacity: 0.82; }
+.section-head .bi-en { margin-top: 5px; }
+.link-card .bi-en { margin-top: 4px; }
+.fact .bi-en { margin-top: 3px; color: #91a0c8; opacity: 1; }
+
+</style>
+</head>
+<body class="landing">
+<a class="skip-link" href="#main">跳到主要内容 / Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="pay4sleep — 首页 / Home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0b1330"/><path d="M27.5 28.4A10.8 10.8 0 0 1 14 14.1a11.7 11.7 0 1 0 13.5 14.3Z" fill="#f1cd72"/></svg>
+      <span class="brand-text"><strong>pay4sleep</strong><small>Legal Center</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航 / Primary navigation">
+      <a href="index.html" aria-current="page">首页<small>Home</small></a><a href="privacy.html">隐私<small>Privacy</small></a><a href="terms.html">条款<small>Terms</small></a><a href="support.html">支持<small>Support</small></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow gold">pay4sleep · Legal &amp; Privacy Center</p>
+        <h1>法律与隐私中心<span class="en" lang="en">Legal &amp; Privacy Center</span></h1>
+        <p class="hero-sub" lang="zh-CN">pay4sleep 用 iOS 屏幕使用时间，在设定的睡眠时段限制白名单以外的 App 和网站。这里说明规则、订阅、数据和你的权利。</p>
+        <p class="hero-sub" lang="en">pay4sleep uses iOS Screen Time to limit apps and websites outside your allow list during the sleep hours you set. This is where you'll find the rules, subscription terms, data practices and your choices.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="privacy.html">隐私政策 · Privacy <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="terms.html">使用条款 · Terms</a>
+          <a class="btn btn-ghost" href="support.html">支持 · Support</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg class="hero-moon" viewBox="0 0 520 520" role="img" aria-label="A crescent moon and stars">
+          <defs>
+            <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffe7a2" stop-opacity=".34"/>
+              <stop offset="55%" stop-color="#ffe7a2" stop-opacity=".10"/>
+              <stop offset="100%" stop-color="#ffe7a2" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="moonFill" x1="15%" y1="8%" x2="88%" y2="96%">
+              <stop offset="0%" stop-color="#fff4cf"/>
+              <stop offset="100%" stop-color="#e8bb56"/>
+            </linearGradient>
+            <mask id="moonMask">
+              <rect width="520" height="520" fill="#fff"/>
+              <circle cx="288" cy="212" r="148" fill="#000"/>
+            </mask>
+          </defs>
+          <circle cx="230" cy="272" r="232" fill="url(#moonGlow)"/>
+          <circle cx="232" cy="268" r="190" fill="none" stroke="#a9bbff" stroke-opacity=".17" stroke-width="1.2" stroke-dasharray="2 11"/>
+          <circle cx="232" cy="268" r="236" fill="none" stroke="#a9bbff" stroke-opacity=".1" stroke-width="1" stroke-dasharray="1 15"/>
+          <circle cx="230" cy="265" r="142" fill="url(#moonFill)" mask="url(#moonMask)"/>
+          <g fill="#fff">
+            <circle cx="392" cy="100" r="3.2" opacity=".85"/>
+            <circle cx="452" cy="186" r="2" opacity=".5"/>
+            <circle cx="332" cy="54" r="1.8" opacity=".6"/>
+            <circle cx="438" cy="334" r="2.4" opacity=".45"/>
+            <circle cx="78" cy="72" r="2.2" opacity=".55"/>
+            <circle cx="66" cy="336" r="1.6" opacity=".4"/>
+          </g>
+          <path d="M416 282c7 21 17 31 38 38-21 7-31 17-38 38-7-21-17-31-38-38 21-7 31-17 38-38Z" fill="#fff" opacity=".4"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="docs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Documents · 法律文件</p>
+        <h2 id="docs-title">先读你需要的内容<span class="en">Start with what you need</span></h2>
+        <p>三份文件，讲清楚 pay4sleep 的隐私做法、订阅与 credit 规则，以及遇到问题怎么处理。<span class="bi-en" lang="en">Three documents covering pay4sleep's privacy practices, subscription and credit rules, and where to get help.</span></p>
+      </div>
+      <div class="link-grid">
+        <a class="link-card" href="privacy.html">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5.5 5.8v5.7c0 4.3 2.7 7.5 6.5 9 3.8-1.5 6.5-4.7 6.5-9V5.8L12 3Z"/><path d="m9.2 11.8 1.9 1.9 3.8-4"/></svg>
+          </span>
+          <h3>隐私政策<span class="card-en" lang="en">Privacy Policy</span></h3>
+          <p>了解数据如何保存在本机、钥匙串备份、可选的 Sign in with Apple，以及删除账号时会发生什么。<span class="bi-en" lang="en">How data is stored on your device, keychain backups, optional Sign in with Apple, and what deletion does.</span></p>
+          <span class="card-cta">阅读隐私政策 <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="link-card" href="terms.html">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h7.2L18 7.8v12.7H6.5V3.5Z"/><path d="M13.5 3.7v4.4h4.3"/><path d="M9.2 12h6.1M9.2 15.4h6.1"/></svg>
+          </span>
+          <h3>使用条款与订阅条款<span class="card-en" lang="en">Terms of Use &amp; Subscription Terms</span></h3>
+          <p>美国区 US$30/月自动续订（其他地区以 App Store 显示为准）、随时在 App Store 取消、退款、credit 规则，以及 Apple 标准 EULA。<span class="bi-en" lang="en">The auto-renewable subscription (US$30/month in the US; the App Store price applies elsewhere), cancellation in the App Store, refunds, credit rules and Apple's Standard EULA.</span></p>
+          <span class="card-cta">阅读使用条款 <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="link-card" href="support.html">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="3.3"/><path d="m6.2 6.2 3.4 3.4M14.4 14.4l3.4 3.4M17.8 6.2l-3.4 3.4M9.6 14.4l-3.4 3.4"/></svg>
+          </span>
+          <h3>支持与帮助<span class="card-en" lang="en">Support</span></h3>
+          <p>取消订阅、恢复购买、删除账号并清除本机数据、紧急解锁和屏幕使用时间权限。<span class="bi-en" lang="en">Cancelling a subscription, restoring purchases, deleting your account and local data, emergency unlock and Screen Time access.</span></p>
+          <span class="card-cta">查看支持页面 <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="facts-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Key facts · 关键事实</p>
+        <h2 id="facts-title">三件事，先说清楚<span class="en">Three things to know</span></h2>
+      </div>
+      <div class="fact-band">
+        <div class="fact">
+          <p class="fact-kicker">01 · No developer server</p>
+          <h3>没有开发者服务器<span class="en" lang="en">No developer server</span></h3>
+          <p>计划、余额和记录保存在本机；Sign in with Apple 是可选的。iCloud 钥匙串由 Apple 同步，开发者无法读取。<span class="bi-en" lang="en">Plans, balances and records live on your device, and Sign in with Apple is optional. iCloud Keychain is synced by Apple and cannot be read by the developer.</span></p>
+        </div>
+        <div class="fact">
+          <p class="fact-kicker">02 · Apple handles payment</p>
+          <h3>支付由 Apple 处理<span class="en" lang="en">Paid through Apple</span></h3>
+          <p>订阅、充值、退款与取消均由 App Store 处理；价格以 App Store 显示为准。删除账号不会自动取消订阅。<span class="bi-en" lang="en">Subscriptions, top-ups, refunds and cancellations are handled by the App Store, and prices are those it displays. Deleting your account does not cancel a subscription.</span></p>
+        </div>
+        <div class="fact">
+          <p class="fact-kicker">03 · Not a medical device</p>
+          <h3>不是医疗器械<span class="en" lang="en">Not a medical device</span></h3>
+          <p>它只帮你在设定的时段减少使用，不保证锁机不被绕过，也不提供医疗建议。<span class="bi-en" lang="en">It only helps you reduce access during the hours you set. It does not guarantee that locking cannot be bypassed and does not provide medical advice.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="index.html" aria-label="pay4sleep — 首页 / Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0b1330"/><path d="M27.5 28.4A10.8 10.8 0 0 1 14 14.1a11.7 11.7 0 1 0 13.5 14.3Z" fill="#f1cd72"/></svg>
+        <span class="brand-text"><strong>pay4sleep</strong><small>Legal Center</small></span>
+      </a>
+      <nav class="footer-nav" aria-label="页脚导航 / Footer navigation">
+        <a href="index.html">首页 / Home</a><a href="privacy.html">隐私 / Privacy</a><a href="terms.html">条款 / Terms</a><a href="support.html">支持 / Support</a>
+      </nav>
+    </div>
+    <p class="footer-note">生效日期 / Effective date: 2026-12-21 · 运营者 / Operator: pay4sleep</p>
+    <p class="footer-note">本网站为 pay4sleep 的法律与隐私信息页面。使用 App 还须遵守 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准 EULA</a>。/ This site provides legal and privacy information for pay4sleep. Use of the App is also subject to <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard EULA</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
